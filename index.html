@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071238">
-
+<meta name="description" content="Cultura Afro-Americana - Loja online de roupas e acessórios de moda.">
 <title>CULTURA AFRO-AMERICANA | Loja Online</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,7 @@
   --azul2:#10265f;
   --vermelho:#ed1728;
   --verde:#16bd58;
-  --branco:#ffffff;
+  --branco:#fff;
   --cinza:#f3f5fa;
   --borda:#d7ddeb;
   --texto:#101525;
@@ -29,24 +29,18 @@
   box-sizing:border-box;
 }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   background:var(--cinza);
   color:var(--texto);
   font-family:'Montserrat',Arial,sans-serif;
+  overflow-x:hidden;
 }
 
-a {
-  text-decoration:none;
-  color:inherit;
-}
-
-button,input {
-  font-family:inherit;
-}
+a { text-decoration:none; color:inherit; }
+button,input { font-family:inherit; }
+img { max-width:100%; }
 
 .container {
   width:95%;
@@ -54,9 +48,7 @@ button,input {
   margin:auto;
 }
 
-/* =========================
-   CABEÇALHO
-========================= */
+/* CABEÇALHO */
 
 .header {
   background:var(--azul);
@@ -85,6 +77,8 @@ button,input {
   width:72px;
   height:72px;
   object-fit:contain;
+  object-position:center;
+  flex-shrink:0;
 }
 
 .logo-placeholder {
@@ -204,31 +198,23 @@ button,input {
   font-size:18px;
 }
 
-/* =========================
-   BANNER PRINCIPAL
-========================= */
+/* BANNER */
 
 .hero {
   width:100%;
   background:var(--azul);
   overflow:hidden;
-  position:relative;
 }
 
 .hero img {
-  width:100%;
   display:block;
+  width:100%;
   height:auto;
-  min-height:260px;
-  object-fit:cover;
+  object-fit:contain;
+  object-position:center;
 }
 
-/* Se quiseres usar um banner com imagem e texto já incorporados,
-   coloca toda a composição no banner-principal.jpg. */
-
-/* =========================
-   TÍTULOS DAS SECÇÕES
-========================= */
+/* TÍTULOS */
 
 .section {
   padding:16px 0 8px;
@@ -259,9 +245,7 @@ button,input {
   font-size:27px;
 }
 
-/* =========================
-   CATEGORIAS
-========================= */
+/* CATEGORIAS */
 
 .categories {
   display:grid;
@@ -288,9 +272,10 @@ button,input {
 .category-card img {
   display:block;
   width:100%;
-  height:115px;
+  height:150px;
   object-fit:contain;
-  background:#f1f3f8;
+  object-position:center;
+  background:#fff;
   border-radius:7px;
 }
 
@@ -314,9 +299,7 @@ button,input {
   border-radius:20px;
 }
 
-/* =========================
-   PRODUTOS
-========================= */
+/* PRODUTOS */
 
 .products {
   display:grid;
@@ -340,12 +323,13 @@ button,input {
 }
 
 .product-image {
-  width:100%;
-  height:145px;
-  object-fit:contain;
-  background:#f1f3f8;
-  border-radius:7px;
   display:block;
+  width:100%;
+  height:170px;
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+  border-radius:7px;
 }
 
 .product-name {
@@ -364,9 +348,7 @@ button,input {
   margin-bottom:9px;
 }
 
-.product-price strong {
-  color:#a40012;
-}
+.product-price strong { color:#a40012; }
 
 .order-button {
   width:100%;
@@ -404,9 +386,7 @@ button,input {
   font-weight:700;
 }
 
-/* =========================
-   FAIXA DE VANTAGENS
-========================= */
+/* VANTAGENS */
 
 .benefits {
   background:linear-gradient(100deg,#071238,#102968);
@@ -458,9 +438,7 @@ button,input {
   white-space:nowrap;
 }
 
-/* =========================
-   RODAPÉ
-========================= */
+/* RODAPÉ */
 
 .footer {
   background:#06102e;
@@ -484,9 +462,7 @@ button,input {
   line-height:1;
 }
 
-.footer-logo span {
-  color:var(--vermelho);
-}
+.footer-logo span { color:var(--vermelho); }
 
 .footer-logo small {
   display:block;
@@ -537,9 +513,7 @@ button,input {
   font-weight:900;
 }
 
-/* =========================
-   BOTÃO FLUTUANTE WHATSAPP
-========================= */
+/* WHATSAPP FLUTUANTE */
 
 .float-whatsapp {
   position:fixed;
@@ -557,9 +531,7 @@ button,input {
   box-shadow:0 4px 15px rgba(0,0,0,.3);
 }
 
-/* =========================
-   RESPONSIVIDADE
-========================= */
+/* TABLETS */
 
 @media(max-width:1100px) {
   .categories,
@@ -567,18 +539,16 @@ button,input {
     grid-template-columns:repeat(4,minmax(0,1fr));
   }
 
-  .nav {
-    gap:12px;
-  }
+  .nav { gap:12px; }
 
   .benefits-content {
     grid-template-columns:repeat(4,1fr);
   }
 
-  .benefit-whatsapp {
-    grid-column:1/-1;
-  }
+  .benefit-whatsapp { grid-column:1/-1; }
 }
+
+/* TELEMÓVEIS */
 
 @media(max-width:750px) {
   .header-content {
@@ -597,17 +567,9 @@ button,input {
     height:48px;
   }
 
-  .logo-text {
-    font-size:21px;
-  }
-
-  .logo-text span {
-    font-size:17px;
-  }
-
-  .logo-text small {
-    font-size:7px;
-  }
+  .logo-text { font-size:21px; }
+  .logo-text span { font-size:17px; }
+  .logo-text small { font-size:7px; }
 
   .logo-placeholder {
     width:45px;
@@ -627,21 +589,11 @@ button,input {
     padding:8px 2px;
   }
 
-  .nav .icon {
-    font-size:17px;
-  }
+  .nav .icon { font-size:17px; }
 
-  .header-right {
-    gap:5px;
-  }
-
-  .search-box input {
-    width:115px;
-  }
-
-  .header-whatsapp {
-    font-size:14px;
-  }
+  .header-right { gap:5px; }
+  .search-box input { width:115px; }
+  .header-whatsapp { font-size:14px; }
 
   .whatsapp-icon {
     width:23px;
@@ -650,7 +602,8 @@ button,input {
   }
 
   .hero img {
-    min-height:0;
+    width:100%;
+    height:auto;
     object-fit:contain;
   }
 
@@ -659,9 +612,7 @@ button,input {
     padding:7px 20px;
   }
 
-  .section-heading span {
-    font-size:20px;
-  }
+  .section-heading span { font-size:20px; }
 
   .categories,
   .products {
@@ -670,21 +621,19 @@ button,input {
   }
 
   .category-card img {
-    height:135px;
+    height:175px;
+    object-fit:contain;
   }
 
   .product-image {
-    height:165px;
+    height:195px;
+    object-fit:contain;
   }
 
   .category-card h3,
-  .product-name {
-    font-size:12px;
-  }
+  .product-name { font-size:12px; }
 
-  .product-price {
-    font-size:12px;
-  }
+  .product-price { font-size:12px; }
 
   .order-button {
     padding:9px 4px;
@@ -696,9 +645,7 @@ button,input {
     padding:15px 0;
   }
 
-  .benefit-whatsapp {
-    grid-column:1/-1;
-  }
+  .benefit-whatsapp { grid-column:1/-1; }
 
   .footer-main {
     grid-template-columns:1fr;
@@ -706,13 +653,8 @@ button,input {
     gap:15px;
   }
 
-  .footer-slogan {
-    font-size:22px;
-  }
-
-  .footer-location {
-    text-align:center;
-  }
+  .footer-slogan { font-size:22px; }
+  .footer-location { text-align:center; }
 
   .footer-bottom {
     flex-direction:column;
@@ -728,40 +670,45 @@ button,input {
   }
 }
 
+/* TELEMÓVEIS PEQUENOS */
+
 @media(max-width:360px) {
-  .logo-text {
-    font-size:17px;
-  }
+  .logo-text { font-size:17px; }
+  .logo-text span { font-size:14px; }
+  .search-box input { width:90px; }
 
-  .logo-text span {
-    font-size:14px;
-  }
+  .category-card img { height:150px; }
+  .product-image { height:170px; }
+}
 
-  .search-box input {
-    width:90px;
-  }
+/* IMAGENS SEM CORTES EM QUALQUER ECRÃ */
+
+img {
+  max-width:100%;
+}
+
+.logo-img,
+.hero img,
+.category-card img,
+.product-image {
+  object-fit:contain !important;
+  object-position:center center;
 }
 </style>
 </head>
 
 <body>
 
-<!-- =========================
-     CABEÇALHO
-========================= -->
+<!-- CABEÇALHO -->
 
 <header class="header" id="inicio">
 <div class="container header-content">
 
   <a href="#inicio" class="logo">
-
-    <!-- LOGOTIPO: SUBSTITUI PELA TUA IMAGEM -->
-    <img
-      src="imagens/logotipo.png"
-      class="logo-img"
-      alt="Cultura Afro-Americana"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
-    >
+    <img src="imagens/logotipo.png"
+         class="logo-img"
+         alt="Cultura Afro-Americana"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
 
     <div class="logo-placeholder" style="display:none">★</div>
 
@@ -770,78 +717,52 @@ button,input {
       <span>AFRO-AMERICANA</span>
       <small>ROUPAS & ACESSÓRIOS DE MODAS</small>
     </div>
-
   </a>
 
   <nav class="nav">
     <a href="#inicio" class="active">
       <span class="icon">⌂</span>Início
     </a>
-
     <a href="#categorias">
       <span class="icon">▦</span>Categorias
     </a>
-
     <a href="#produtos">
       <span class="icon">▣</span>Produtos
     </a>
-
     <a href="#sobre">
       <span class="icon">ⓘ</span>Sobre Nós
     </a>
-
     <a href="#contacto">
       <span class="icon">✉</span>Contacto
     </a>
   </nav>
 
   <div class="header-right">
-
     <form class="search-box" id="searchForm">
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Pesquisar produtos..."
-      >
+      <input type="search" id="searchInput"
+             placeholder="Pesquisar produtos...">
       <button type="submit">⌕</button>
     </form>
 
     <a class="header-whatsapp"
        href="https://wa.me/244955873601"
-       target="_blank">
-       <span class="whatsapp-icon">◉</span>
-       955873601
+       target="_blank" rel="noopener">
+      <span class="whatsapp-icon">◉</span>
+      955873601
     </a>
-
   </div>
 
 </div>
 </header>
 
-
-<!-- =========================
-     BANNER PRINCIPAL
-========================= -->
+<!-- BANNER PRINCIPAL -->
 
 <section class="hero">
-
-  <!--
-  MUDA A IMAGEM banner-principal.jpg
-  PELA TUA IMAGEM PUBLICITÁRIA COM OS MODELOS.
-  RECOMENDAÇÃO: 1440 x 520 PIXELS.
-  -->
-
-  <img
-    src="imagens/banner-principal.jpg"
-    alt="Cultura Afro-Americana - Banner principal"
-  >
-
+  <img src="imagens/banner-principal.jpg"
+       alt="Cultura Afro-Americana - Banner principal">
 </section>
 
-
-<!-- =========================
-     CATEGORIAS
-========================= -->
+<!-- CATEGORIAS -->
 
 <section class="section container" id="categorias">
 
@@ -904,10 +825,7 @@ button,input {
 </div>
 </section>
 
-
-<!-- =========================
-     PRODUTOS EM DESTAQUE
-========================= -->
+<!-- PRODUTOS -->
 
 <section class="section container" id="produtos">
 
@@ -919,155 +837,76 @@ button,input {
 
 <div class="products" id="productGrid">
 
-  <!-- PRODUTO 1 -->
   <article class="product-card" data-name="Calça Jeans Premium" data-category="Calças">
-
-    <img src="imagens/produto-calca-jeans.jpg"
-         class="product-image"
-         alt="Calça Jeans Premium">
-
+    <img src="imagens/produto-calca-jeans.jpg" class="product-image" alt="Calça Jeans Premium">
     <h3 class="product-name">Calça Jeans Premium</h3>
-
     <p class="product-price">Preço: <strong>45.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Calça Jeans Premium','45.000 Kz')">
+    <button class="order-button" onclick="encomendar('Calça Jeans Premium','45.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 2 -->
   <article class="product-card" data-name="T-Shirt Nike" data-category="T-Shirt">
-
-    <img src="imagens/produto-tshirt.jpg"
-         class="product-image"
-         alt="T-Shirt Nike">
-
+    <img src="imagens/produto-tshirt.jpg" class="product-image" alt="T-Shirt Nike">
     <h3 class="product-name">T-Shirt Nike</h3>
-
     <p class="product-price">Preço: <strong>20.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('T-Shirt Nike','20.000 Kz')">
+    <button class="order-button" onclick="encomendar('T-Shirt Nike','20.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 3 -->
   <article class="product-card" data-name="Casaco Moderno" data-category="Casacos">
-
-    <img src="imagens/produto-casaco.jpg"
-         class="product-image"
-         alt="Casaco Moderno">
-
+    <img src="imagens/produto-casaco.jpg" class="product-image" alt="Casaco Moderno">
     <h3 class="product-name">Casaco Moderno</h3>
-
     <p class="product-price">Preço: <strong>50.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Casaco Moderno','50.000 Kz')">
+    <button class="order-button" onclick="encomendar('Casaco Moderno','50.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 4 -->
   <article class="product-card" data-name="Calção Desportivo" data-category="Calções">
-
-    <img src="imagens/produto-calcoes.jpg"
-         class="product-image"
-         alt="Calção Desportivo">
-
+    <img src="imagens/produto-calcoes.jpg" class="product-image" alt="Calção Desportivo">
     <h3 class="product-name">Calção Desportivo</h3>
-
     <p class="product-price">Preço: <strong>25.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Calção Desportivo','25.000 Kz')">
+    <button class="order-button" onclick="encomendar('Calção Desportivo','25.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 5 -->
   <article class="product-card" data-name="Parte Escorno" data-category="Parte Escorno">
-
-    <img src="imagens/produto-parte-escorno.jpg"
-         class="product-image"
-         alt="Parte Escorno">
-
+    <img src="imagens/produto-parte-escorno.jpg" class="product-image" alt="Parte Escorno">
     <h3 class="product-name">Parte Escorno</h3>
-
     <p class="product-price">Preço: <strong>30.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Parte Escorno','30.000 Kz')">
+    <button class="order-button" onclick="encomendar('Parte Escorno','30.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 6 -->
   <article class="product-card" data-name="Calçado Desportivo" data-category="Calçados">
-
-    <img src="imagens/produto-calcado.jpg"
-         class="product-image"
-         alt="Calçado Desportivo">
-
+    <img src="imagens/produto-calcado.jpg" class="product-image" alt="Calçado Desportivo">
     <h3 class="product-name">Calçado Desportivo</h3>
-
     <p class="product-price">Preço: <strong>60.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Calçado Desportivo','60.000 Kz')">
+    <button class="order-button" onclick="encomendar('Calçado Desportivo','60.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 7 -->
   <article class="product-card" data-name="Boné Estiloso" data-category="Acessórios">
-
-    <img src="imagens/produto-bone.jpg"
-         class="product-image"
-         alt="Boné Estiloso">
-
+    <img src="imagens/produto-bone.jpg" class="product-image" alt="Boné Estiloso">
     <h3 class="product-name">Boné Estiloso</h3>
-
     <p class="product-price">Preço: <strong>18.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Boné Estiloso','18.000 Kz')">
+    <button class="order-button" onclick="encomendar('Boné Estiloso','18.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
-
-  <!-- PRODUTO 8 -->
   <article class="product-card" data-name="Camisa Social" data-category="Chapéus & Camisas">
-
-    <img src="imagens/produto-camisa.jpg"
-         class="product-image"
-         alt="Camisa Social">
-
+    <img src="imagens/produto-camisa.jpg" class="product-image" alt="Camisa Social">
     <h3 class="product-name">Camisa Social</h3>
-
     <p class="product-price">Preço: <strong>35.000 Kz</strong></p>
-
-    <button class="order-button"
-      onclick="encomendar('Camisa Social','35.000 Kz')">
+    <button class="order-button" onclick="encomendar('Camisa Social','35.000 Kz')">
       <span>◉</span> Encomendar
     </button>
-
   </article>
 
   <div class="no-products" id="noProducts">
@@ -1077,10 +916,7 @@ button,input {
 </div>
 </section>
 
-
-<!-- =========================
-     VANTAGENS DA LOJA
-========================= -->
+<!-- VANTAGENS -->
 
 <section class="benefits" id="sobre">
 
@@ -1102,204 +938,151 @@ button,input {
   </div>
 
   <div class="benefit">
-    <div class="benefit-icon">🎧</div>
-    Atendimento<br>Personalizado
+    <div class="benefit-icon">⭐</div>
+    Melhor<br>Atendimento
   </div>
 
   <a class="benefit-whatsapp"
      href="https://wa.me/244955873601"
-     target="_blank">
-
-    Faça já a sua encomenda pelo WhatsApp
-
-    <strong>◉ 955873601</strong>
-
-    Rápido • Fácil • Seguro
-
+     target="_blank" rel="noopener">
+    FAÇA JÁ A SUA ENCOMENDA
+    <strong>955 873 601</strong>
+    Atendimento pelo WhatsApp
   </a>
 
 </div>
 </section>
 
-
-<!-- =========================
-     RODAPÉ
-========================= -->
+<!-- RODAPÉ -->
 
 <footer class="footer" id="contacto">
 
-<div class="container footer-main">
+<div class="container">
 
-  <div class="footer-logo">
-    CULTURA
-    <br>
-    <span>AFRO-AMERICANA</span>
-    <small>ROUPAS & ACESSÓRIOS DE MODAS</small>
+  <div class="footer-main">
+
+    <div class="footer-logo">
+      CULTURA
+      <span>AFRO-AMERICANA</span>
+      <small>ROUPAS & ACESSÓRIOS DE MODAS</small>
+    </div>
+
+    <div class="footer-slogan">
+      O teu estilo, a tua identidade!
+    </div>
+
+    <div class="footer-location">
+      <div>📍 Huambo e Luanda</div>
+      <div>📞 972436887</div>
+      <div>WhatsApp: 955873601</div>
+    </div>
+
   </div>
 
-  <div class="footer-slogan">
-    Moda que combina com você!
-  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Cultura Afro-Americana. Todos os direitos reservados.</p>
 
-  <div class="footer-location">
-    📍 Luanda & Luanda
-    <br>
-    Encomendas em todo Angola
-    <br>
-    <a href="https://wa.me/244955873601">
-      WhatsApp: 955873601
-    </a>
-  </div>
-
-</div>
-
-<div class="container footer-bottom">
-
-  <p>
-    © <span id="year"></span>
-    Cultura Afro-Americana.
-    Todos os direitos reservados.
-  </p>
-
-  <div class="socials">
-    Siga-nos:
-
-    <a href="#" aria-label="Facebook">f</a>
-    <a href="#" aria-label="Instagram">◎</a>
-    <a href="#" aria-label="TikTok">♪</a>
-    <a href="#" aria-label="YouTube">▶</a>
+    <div class="socials">
+      <a href="https://wa.me/244955873601" target="_blank" aria-label="WhatsApp">W</a>
+      <a href="#inicio" aria-label="Início">⌂</a>
+    </div>
   </div>
 
 </div>
 </footer>
 
-
-<!-- WHATSAPP FLUTUANTE -->
+<!-- BOTÃO WHATSAPP FLUTUANTE -->
 
 <a class="float-whatsapp"
    href="https://wa.me/244955873601"
    target="_blank"
-   aria-label="WhatsApp">
-   ◉
+   rel="noopener"
+   aria-label="Falar pelo WhatsApp">
+  ◉
 </a>
 
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
-// CONTACTO DA LOJA
-const WHATSAPP = "244955873601";
+// NÚMERO DE WHATSAPP DA LOJA
+const numeroWhatsApp = "244955873601";
 
-// FUNÇÃO DE ENCOMENDA
-function encomendar(produto, preco) {
-
+// ENCOMENDAR PRODUTOS
+function encomendar(nome, preco) {
   const mensagem =
-`Olá! Vim através do site CULTURA AFRO-AMERICANA.
+    `Olá! Gostaria de encomendar o seguinte produto:\n\n` +
+    `Produto: ${nome}\n` +
+    `Preço: ${preco}\n\n` +
+    `Gostaria de saber mais informações.`;
 
-Gostaria de fazer a seguinte encomenda:
+  const url =
+    "https://wa.me/" + numeroWhatsApp +
+    "?text=" + encodeURIComponent(mensagem);
 
-Produto: ${produto}
-Preço: ${preco}
-
-Gostaria de confirmar a disponibilidade e a entrega.
-
-Obrigado!`;
-
-  const link =
-    "https://wa.me/" +
-    WHATSAPP +
-    "?text=" +
-    encodeURIComponent(mensagem);
-
-  window.open(link, "_blank");
+  window.open(url, "_blank");
 }
 
-
-// PESQUISA DE PRODUTOS
-
+// PESQUISAR PRODUTOS
 const searchForm = document.getElementById("searchForm");
 const searchInput = document.getElementById("searchInput");
 const productCards = document.querySelectorAll(".product-card");
 const noProducts = document.getElementById("noProducts");
 
-function filtrarProdutos(texto) {
+function pesquisarProdutos() {
+  const termo = searchInput.value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .trim();
 
-  const pesquisa = texto.toLowerCase().trim();
   let encontrados = 0;
 
   productCards.forEach(card => {
+    const nome = (card.dataset.name || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
 
-    const nome = card.dataset.name.toLowerCase();
-    const categoria = card.dataset.category.toLowerCase();
+    const categoria = (card.dataset.category || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
 
-    const encontrado =
-      nome.includes(pesquisa) ||
-      categoria.includes(pesquisa);
+    const corresponde =
+      nome.includes(termo) ||
+      categoria.includes(termo);
 
-    card.style.display = encontrado ? "" : "none";
+    card.style.display = corresponde ? "" : "none";
 
-    if(encontrado) encontrados++;
-
+    if (corresponde) encontrados++;
   });
 
   noProducts.style.display =
     encontrados === 0 ? "block" : "none";
 }
 
-searchForm.addEventListener("submit", function(event) {
+searchForm.addEventListener("submit", function(e) {
+  e.preventDefault();
+  pesquisarProdutos();
 
-  event.preventDefault();
-
-  filtrarProdutos(searchInput.value);
-
-  document.getElementById("produtos").scrollIntoView({
-    behavior:"smooth"
-  });
-
+  document.getElementById("produtos")
+    .scrollIntoView({behavior:"smooth"});
 });
 
+searchInput.addEventListener("input", pesquisarProdutos);
 
-// FILTRO POR CATEGORIA
-
+// FILTRAR AO CLICAR NAS CATEGORIAS
 document.querySelectorAll(".category-card").forEach(card => {
-
   card.addEventListener("click", function() {
-
-    const categoria = this.dataset.category;
-
-    searchInput.value = categoria;
-
-    filtrarProdutos(categoria);
-
+    searchInput.value = this.dataset.category;
+    pesquisarProdutos();
   });
-
 });
-
 
 // ANO AUTOMÁTICO
-
 document.getElementById("year").textContent =
   new Date().getFullYear();
-
-
-// MENU ATIVO
-
-document.querySelectorAll(".nav a").forEach(link => {
-
-  link.addEventListener("click", function() {
-
-    document.querySelectorAll(".nav a").forEach(item => {
-      item.classList.remove("active");
-    });
-
-    this.classList.add("active");
-
-  });
-
-});
 
 </script>
 
