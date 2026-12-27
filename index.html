@@ -1,155 +1,436 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="pt-AO">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CULTURA AFRO-AMERICANA — Roupas &amp; Acessórios de Modas</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Pacifico&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <style>
-    :root {
-      --navy: #041336;
-      --navy-dark: #020b22;
-      --red: #e10613;
-      --green-wa: #22c55e;
-      --border: #d9e1ec;
-      --text: #0f172a;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Montserrat', sans-serif; background: #f4f7fb; color: var(--text); overflow-x: hidden; }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071238">
+<meta name="description" content="Cultura Afro-Americana — roupas e acessórios de moda. Encomende pelo WhatsApp.">
+<title>Cultura Afro-Americana | Roupas & Acessórios</title>
 
-    .top-header {
-      background: linear-gradient(90deg, #020b22 0%, #061c4f 55%, #020b22 100%);
-      border-bottom: 3px solid var(--red);
-      position: sticky; top: 0; z-index: 1000;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
-    }
-    .header-inner {
-      max-width: 1440px; margin: 0 auto; padding: 10px 16px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-    }
-    .brand-logo { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
-    .logo-title { font-family: 'Anton', sans-serif; font-size: 26px; color: #fff; letter-spacing: 1px; }
-    .logo-sub-main { font-weight: 900; font-style: italic; font-size: 13px; color: var(--red); }
-    .logo-sub-tag { font-size: 8px; font-weight: 700; color: #e2e8f0; letter-spacing: 0.6px; }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 
-    .main-nav { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-    .nav-link {
-      color: #fff; text-decoration: none; font-size: 12px; font-weight: 700;
-      display: flex; flex-direction: column; align-items: center; gap: 4px;
-      padding: 6px 8px; border-bottom: 3px solid transparent;
-    }
-    .nav-link.active, .nav-link:hover { border-bottom-color: var(--red); }
+<style>
+:root {
+ --navy:#071238;
+ --navy2:#0b1d50;
+ --red:#e51d2a;
+ --green:#16b957;
+ --white:#fff;
+ --ink:#111827;
+ --muted:#687080;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f4f6fb;color:var(--ink);font-family:Montserrat,Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+.wrap{width:min(1240px,94%);margin:auto}
 
-    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .search-box { display: flex; align-items: center; background: #fff; border-radius: 6px; overflow: hidden; border: 2px solid #cbd5e1; }
-    .search-box input { border: none; outline: none; padding: 7px 10px; font-size: 12px; width: 155px; font-family: inherit; }
-    .search-box button { background: var(--red); color: #fff; border: none; padding: 8px 11px; cursor: pointer; }
+/* CABEÇALHO */
+.topbar{background:var(--navy);color:#fff;border-bottom:2px solid #d5d9e8}
+.head{min-height:88px;display:flex;align-items:center;gap:22px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-width:255px}
+.brand-mark{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#fff 0 7%,#e51d2a 8% 22%,#071238 23% 100%);border:2px solid #fff;font-size:29px}
+.brand-name{font-family:Oswald,sans-serif;font-weight:700;font-style:italic;font-size:26px;line-height:.9;color:#fff;text-shadow:2px 2px 0 #143b9a}
+.brand-name span{display:block;color:var(--red);font-size:20px}
+.brand small{display:block;font-size:9px;letter-spacing:1px;font-weight:800;margin-top:5px;color:#e8eaf3}
+.nav{display:flex;align-items:center;gap:24px}
+.nav a{font-size:12px;font-weight:800;padding:12px 0;border-bottom:4px solid transparent}
+.nav a:hover,.nav a.active{border-color:var(--red)}
+.nav a span{display:block;text-align:center;font-size:19px;margin-bottom:4px}
+.head-right{display:flex;flex-direction:column;align-items:flex-end;gap:7px}
+.search{display:flex;height:35px}
+.search input{width:165px;border:0;border-radius:7px 0 0 7px;padding:0 12px;font-size:11px;outline:none}
+.search button{border:0;background:var(--red);color:#fff;padding:0 12px;border-radius:0 7px 7px 0;cursor:pointer;font-size:17px}
+.head-phone{font-size:21px;font-weight:900;display:flex;align-items:center;gap:8px}
+.wa-dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--green);font-size:18px}
 
-    .whatsapp-top-btn {
-      display: inline-flex; align-items: center; gap: 7px; background: var(--green-wa); color: #fff;
-      text-decoration: none; font-weight: 900; font-size: 15px; padding: 6px 12px;
-      border-radius: 999px; border: 2px solid #bbf7d0; white-space: nowrap;
-    }
+/* BANNER PRINCIPAL */
+.hero{position:relative;overflow:hidden;min-height:410px;color:#fff;background:linear-gradient(105deg,rgba(5,16,53,.84),rgba(7,18,56,.72)),url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=85') center 35%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 42px,rgba(255,255,255,.045) 43px 47px),linear-gradient(110deg,rgba(10,35,100,.25),transparent 55%,rgba(218,20,40,.28))}
+.hero-inner{position:relative;z-index:1;min-height:410px;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:20px;padding:35px 0}
+.hero-copy{max-width:520px}
+.eyebrow{display:inline-block;border-left:5px solid var(--red);padding:5px 12px;background:rgba(255,255,255,.12);font-weight:800;letter-spacing:2px;font-size:12px}
+.hero h1{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:clamp(43px,6vw,76px);line-height:.9;margin:17px 0 10px;font-style:italic;text-shadow:3px 4px 0 rgba(0,0,0,.25)}
+.hero h1 .usa{color:#fff;background:repeating-linear-gradient(0deg,#fff 0 8px,#e51d2a 8px 16px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h1 .red{color:var(--red)}
+.hero-sub{font-weight:900;font-size:clamp(15px,2vw,22px);letter-spacing:2px;margin:0 0 22px}
+.hero-tag{font-family:cursive;font-style:italic;font-size:clamp(22px,3vw,34px);line-height:1.1;margin:20px 0}
+.hero-tag b{color:#ff3443}
+.hero-benefits{display:grid;gap:8px;font-weight:800;font-size:14px}
+.hero-benefits div:before{content:'✓';display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;background:var(--red);margin-right:9px}
+.btn-red{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(#ff3542,#d90018);color:#fff;border:2px solid rgba(255,255,255,.55);border-radius:30px;padding:13px 25px;font-weight:900;text-transform:uppercase;box-shadow:0 5px 0 rgba(0,0,0,.2);cursor:pointer;transition:.2s}
+.btn-red:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero .btn-red{margin-top:22px}
+.hero-visual{height:100%;min-height:310px;display:flex;align-items:center;justify-content:center}
+.hero-visual img{max-height:370px;max-width:100%;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,0,0,.45));border-radius:14px;mix-blend-mode:screen;opacity:.94}
 
-    .hero-section {
-      position: relative; min-height: 440px;
-      background: radial-gradient(circle at 25% 45%, #c8102e 0%, #091b4c 48%, #02081c 100%);
-      display: flex; align-items: center; overflow: hidden;
-    }
-    .hero-overlay {
-      width: 100%; max-width: 1440px; margin: 0 auto; padding: 36px 24px;
-      display: flex; justify-content: flex-end;
-    }
-    .hero-content {
-      width: 100%; max-width: 640px; background: rgba(2,11,34,0.78);
-      border-radius: 16px; padding: 24px 28px; border: 1px solid rgba(255,255,255,0.2); text-align: center;
-    }
-    .hero-title-top { font-family: 'Anton', sans-serif; font-size: clamp(40px, 6vw, 72px); color: #fff; line-height: 0.98; }
-    .hero-title-mid { font-weight: 900; font-style: italic; font-size: clamp(28px, 4.4vw, 52px); color: var(--red); -webkit-text-stroke: 1.5px #fff; }
-    .hero-subtitle-line { margin-top: 6px; font-size: clamp(12px, 1.6vw, 18px); font-weight: 800; color: #f8fafc; letter-spacing: 1.5px; border-top: 2px solid rgba(255,255,255,0.5); border-bottom: 2px solid rgba(255,255,255,0.5); padding: 4px 0; }
-    .hero-bottom-row { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-    .hero-script { font-family: 'Pacifico', cursive; font-size: clamp(24px, 3vw, 36px); color: #fff; text-align: left; }
-    .hero-script span { color: #ff2a37; }
-    .hero-checks { list-style: none; text-align: left; display: flex; flex-direction: column; gap: 7px; color: #fff; font-weight: 700; font-size: 14px; }
-    .check-circle { width: 22px; height: 22px; border-radius: 50%; background: var(--red); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; margin-right: 6px; }
-    .btn-comprar-agora {
-      margin-top: 20px; display: inline-flex; align-items: center; gap: 10px;
-      background: linear-gradient(180deg, #ff1f2d 0%, #b90410 100%); color: #fff;
-      text-decoration: none; font-weight: 900; font-size: 20px; padding: 12px 32px;
-      border-radius: 999px; border: 3px solid #fff;
-    }
+/* CATEGORIAS E PRODUTOS */
+.section{padding:18px 0 8px}
+.section-title{display:flex;align-items:center;justify-content:center;gap:15px;margin:0 auto 14px;color:#fff}
+.section-title span{color:var(--red);font-size:25px}
+.section-title h2{margin:0;background:var(--navy2);padding:7px 45px;border-radius:0 0 16px 16px;font-family:Oswald,sans-serif;font-style:italic;font-size:24px;line-height:1;box-shadow:0 4px 0 #d6dced}
+.category-grid,.product-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.category-card,.product-card{background:#fff;border:1px solid #d7dced;border-radius:10px;padding:8px;text-align:center;box-shadow:0 3px 10px rgba(7,18,56,.06);min-width:0}
+.category-card img{width:100%;height:105px;object-fit:contain;background:#f0f2f8;border-radius:7px}
+.category-card h3{font-size:12px;margin:7px 0 8px;min-height:28px;display:grid;place-items:center}
+.mini-btn{display:inline-block;background:linear-gradient(#ff3b45,#d80b1e);color:#fff;padding:6px 10px;border-radius:20px;font-size:10px;font-weight:800;white-space:nowrap}
+.product-card{padding:8px 8px 9px}
+.product-card img{width:100%;height:135px;object-fit:contain;background:#f0f2f8;border-radius:7px}
+.product-card h3{font-size:11px;margin:7px 0 4px;min-height:28px;display:grid;place-items:center}
+.price{font-size:11px;font-weight:700;margin:0 0 8px}
+.price strong{color:#9b101c}
+.order-btn{display:flex;justify-content:center;align-items:center;gap:5px;width:100%;border:0;border-radius:6px;background:linear-gradient(#ff393f,#d9081b);color:#fff;padding:7px 3px;font-size:10px;font-weight:900;cursor:pointer}
+.order-btn .wa{font-size:13px;background:#14bd59;border-radius:50%;width:17px;height:17px;display:grid;place-items:center}
+.empty{display:none;text-align:center;padding:30px;color:var(--muted);grid-column:1/-1}
 
-    .catalog-section { max-width: 1440px; margin: 0 auto; padding: 24px 16px; }
-    .section-ribbon-wrap { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 18px; }
-    .section-ribbon { background: linear-gradient(90deg, #041336 0%, #0d3282 50%, #041336 100%); color: #fff; font-style: italic; font-weight: 900; font-size: clamp(20px, 2.5vw, 30px); padding: 8px 42px; border-radius: 6px; border: 2px solid #cbd5e1; }
-    .ribbon-star { color: var(--red); font-size: 22px; }
+/* VANTAGENS E RODAPE */
+.trust{margin-top:18px;background:linear-gradient(105deg,var(--navy),#10265f);color:#fff}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr) 2.2fr;align-items:center;gap:12px;padding:17px 0}
+.trust-item{text-align:center;font-size:12px;font-weight:800}
+.trust-item .ico{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--navy);font-size:26px;margin:0 auto 7px}
+.trust-order{background:linear-gradient(100deg,#e7192b,#071238 25%);border:3px solid #e7192b;border-radius:25px;padding:12px 16px;text-align:center;font-size:12px;font-weight:800}
+.trust-order strong{display:block;font-size:clamp(20px,3vw,34px);white-space:nowrap}
+.footer{background:#06102f;color:#fff;border-top:3px solid #d5d9e8}
+.footer-main{display:grid;grid-template-columns:1fr 1.4fr 1fr;align-items:center;gap:18px;padding:22px 0}
+.footer-brand{font-family:Oswald,sans-serif;font-size:27px;font-weight:700;font-style:italic;line-height:.95}
+.footer-brand span{color:var(--red)}
+.footer-slogan{text-align:center;font-family:cursive;font-size:25px;font-style:italic}
+.footer-location{text-align:right;font-size:13px;font-weight:800}
+.footer-bottom{border-top:1px solid #526080;padding:10px 0;display:flex;justify-content:space-between;gap:12px;font-size:10px;color:#dce2f4}
+.social{display:flex;gap:10px;font-size:15px}
+.social a{display:grid;place-items:center;width:23px;height:23px;background:#fff;color:#071238;border-radius:50%;font-weight:900}
 
-    .cards-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
-    .category-card, .product-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 8px;
-      display: flex; flex-direction: column; align-items: center; text-align: center;
-      box-shadow: 0 3px 10px rgba(4,19,54,0.08);
-    }
-    .card-img-box {
-      width: 100%; aspect-ratio: 1 / 1; background: #eef2f7; border-radius: 8px; overflow: hidden;
-      display: flex; align-items: center; justify-content: center; margin-bottom: 8px; position: relative;
-    }
-    .card-img-box img { width: 100%; height: 100%; object-fit: cover; }
-    .card-title, .product-name { font-size: 13px; font-weight: 800; color: var(--navy); margin-bottom: 6px; min-height: 32px; display: flex; align-items: center; justify-content: center; }
-    .product-price { font-size: 12px; color: #1e293b; margin-bottom: 8px; }
-    .product-price strong { color: var(--red); font-weight: 900; }
+/* TABLETS */
+@media(max-width:1000px){
+ .category-grid,.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .nav{gap:13px}
+ .brand{min-width:210px}
+ .trust-inner{grid-template-columns:repeat(4,1fr)}
+ .trust-order{grid-column:1/-1}
+ .hero-visual img{max-height:300px}
+}
 
-    .btn-ver-produtos, .btn-encomendar {
-      width: 100%; background: linear-gradient(180deg, #ff1e2d 0%, #c80512 100%); color: #fff;
-      border: none; text-decoration: none; border-radius: 999px; padding: 7px 10px;
-      font-size: 11px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
-    }
-    .btn-encomendar i { color: #4ade80; font-size: 14px; }
-
-    .trust-banner {
-      margin-top: 24px;
-      background: linear-gradient(90deg, #031130 0%, #092463 58%, #c80512 58%, #e10613 100%);
-      color: #fff; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
-    }
-    .trust-left { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
-    .trust-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; font-size: 12px; font-weight: 800; }
-    .trust-icon { width: 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: 22px; }
-    .trust-whatsapp-box { background: var(--navy-dark); border: 3px solid #facc15; border-radius: 16px; padding: 10px 26px; color: #fff; text-decoration: none; text-align: center; }
-    .trust-wa-main { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 32px; font-weight: 900; }
-    .trust-wa-main i { color: var(--green-wa); }
-
-    .site-footer { background: #02091d; color: #fff; }
-    .footer-top { max-width: 1440px; margin: 0 auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.15); }
-    .footer-brand-name { font-family: 'Anton', sans-serif; font-size: 28px; line-height: 1; }
-    .footer-brand-mid { font-weight: 900; font-style: italic; color: var(--red); font-size: 16px; }
-    .footer-slogan { font-family: 'Pacifico', cursive; font-size: clamp(22px, 3vw, 34px); }
-    .footer-bottom { max-width: 1440px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-size: 13px; }
-    .footer-socials { display: flex; align-items: center; gap: 10px; }
-    .footer-socials a { width: 28px; height: 28px; border-radius: 50%; background: #2563eb; color: #fff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
-
-    @media (max-width: 1200px) { .cards-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-    @media (max-width: 768px) {
-      .hero-overlay { justify-content: center; padding: 24px 14px; }
-      .trust-banner { background: linear-gradient(180deg, #031130 0%, #092463 60%, #c80512 60%, #e10613 100%); justify-content: center; }
-      .footer-top, .footer-bottom { justify-content: center; text-align: center; }
-    }
-    @media (max-width: 560px) { .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  </style>
+/* TELEMOVEIS */
+@media(max-width:700px){
+ .head{padding:12px 0;flex-wrap:wrap;gap:12px}
+ .brand{min-width:0;flex:1}
+ .brand-mark{width:45px;height:45px;font-size:23px}
+ .brand-name{font-size:22px}
+ .brand-name span{font-size:17px}
+ .nav{order:3;width:100%;justify-content:space-between;gap:6px}
+ .nav a{font-size:10px}
+ .nav a span{font-size:16px}
+ .head-right{gap:5px}
+ .search input{width:125px}
+ .head-phone{font-size:15px}
+ .wa-dot{width:24px;height:24px}
+ .hero-inner{grid-template-columns:1fr;min-height:0;padding:40px 0}
+ .hero{min-height:0}
+ .hero-visual{display:none}
+ .hero-copy{max-width:100%}
+ .hero h1{font-size:52px}
+ .hero-benefits{grid-template-columns:1fr 1fr;font-size:12px}
+ .section-title h2{font-size:20px;padding:7px 24px}
+ .category-grid,.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .category-card img{height:125px}
+ .product-card img{height:155px}
+ .category-card h3,.product-card h3{font-size:12px}
+ .price{font-size:12px}
+ .order-btn{font-size:11px;padding:9px}
+ .trust-inner{grid-template-columns:repeat(2,1fr);padding:15px 0}
+ .trust-order{grid-column:1/-1}
+ .footer-main{grid-template-columns:1fr;text-align:center}
+ .footer-location{text-align:center}
+ .footer-slogan{font-size:22px}
+ .footer-bottom{flex-direction:column;align-items:center;text-align:center}
+}
+@media(min-width:701px) and (max-width:850px){
+ .head{flex-wrap:wrap;padding:10px 0}
+ .nav{order:3;width:100%;justify-content:center}
+ .hero h1{font-size:55px}
+}
+</style>
 </head>
-<body>
-  <header class="top-header" id="inicio">
-    <div class="header-inner">
-      <a href="#inicio" class="brand-logo">
-        <span class="logo-title">CULTURA</span>
-        <span class="logo-sub-main">AFRO-AMERICANA</span>
-        <span class="logo-sub-tag">ROUPAS &amp; ACESSÓRIOS DE MODAS</span>
-      </a>
 
-      <nav class="main-nav">
-        <a href="#inicio" class="nav-link active"><i class="fa-solid fa-house"></i><span>Início</span></a>
-        <a href="#categorias" class="nav-link"><i class="fa-solid fa-border-all"></i><span>Categorias</span></a>
-        <a href="#produtos" class="nav-link"><i class="fa-solid fa-bag-shopping"></i><span>Produtos</span></a>
+<body>
+<header class="topbar" id="inicio">
+ <div class="wrap head">
+  <a class="brand" href="#inicio" aria-label="Cultura Afro-Americana - Início">
+   <div class="brand-mark">★</div>
+   <div>
+    <div class="brand-name">CULTURA <span>AFRO-AMERICANA</span></div>
+    <small>ROUPAS & ACESSÓRIOS DE MODAS</small>
+   </div>
+  </a>
+
+  <nav class="nav" aria-label="Navegação principal">
+   <a class="active" href="#inicio"><span>⌂</span>Início</a>
+   <a href="#categorias"><span>▦</span>Categorias</a>
+   <a href="#produtos"><span>▣</span>Produtos</a>
+   <a href="#sobre"><span>ⓘ</span>Sobre Nós</a>
+   <a href="#contacto"><span>✉</span>Contacto</a>
+  </nav>
+
+  <div class="head-right">
+   <form class="search" id="searchForm">
+    <input id="searchInput" type="search" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos">
+    <button type="submit" aria-label="Pesquisar">⌕</button>
+   </form>
+   <a class="head-phone" href="https://wa.me/244955873601" target="_blank" rel="noopener">
+    <span class="wa-dot">◉</span>955873601
+   </a>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-inner">
+  <div class="hero-copy">
+   <span class="eyebrow">ESTILO • IDENTIDADE • ATITUDE</span>
+   <h1><span class="usa">CULTURA</span><br>AFRO-<span class="red">AMERICANA</span></h1>
+   <p class="hero-sub">ROUPAS & ACESSÓRIOS DE MODAS</p>
+   <p class="hero-tag">Vista o seu estilo,<br>com <b>orgulho!</b></p>
+   <div class="hero-benefits">
+    <div>Qualidade Garantida</div>
+    <div>Moda Atual</div>
+    <div>Preços Acessíveis</div>
+    <div>Entrega Rápida</div>
+   </div>
+   <a class="btn-red" href="#produtos">🛒 COMPRAR AGORA</a>
+  </div>
+  <div class="hero-visual">
+   <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=850&q=85" alt="Moda urbana e estilo contemporâneo">
+  </div>
+ </div>
+</section>
+
+<section class="section wrap" id="categorias">
+ <div class="section-title"><span>★</span><h2>Nossas Categorias</h2><span>★</span></div>
+ <div class="category-grid">
+
+  <a class="category-card" href="#produtos" data-category="Calças">
+   <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=400&q=80" alt="Calças">
+   <h3>Calças</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="T-Shirt">
+   <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80" alt="T-shirt">
+   <h3>T'SHIRT</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="Casacos">
+   <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=400&q=80" alt="Casacos">
+   <h3>Casacos</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="Calções">
+   <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=400&q=80" alt="Calções">
+   <h3>Calções</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="Parte Escorno">
+   <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=400&q=80" alt="Parte de baixo">
+   <h3>Parte Escorno</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="Calçados">
+   <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80" alt="Calçados">
+   <h3>Calçados</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="Acessórios">
+   <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=400&q=80" alt="Boné">
+   <h3>Acessórios</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+  <a class="category-card" href="#produtos" data-category="Chapéus & Camisas">
+   <img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=400&q=80" alt="Camisa">
+   <h3>Chapéus & Camisas</h3><span class="mini-btn">Ver Produtos ➜</span>
+  </a>
+
+ </div>
+</section>
+
+<section class="section wrap" id="produtos">
+ <div class="section-title"><span>★</span><h2>Produtos em Destaque</h2><span>★</span></div>
+
+ <div class="product-grid" id="productGrid">
+
+  <article class="product-card" data-name="Calça Jeans Premium" data-category="Calças">
+   <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=500&q=85" alt="Calça Jeans Premium">
+   <h3>Calça Jeans Premium</h3>
+   <p class="price">Preço: <strong>45.000 Kz</strong></p>
+   <button class="order-btn" data-product="Calça Jeans Premium" data-price="45.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="T-Shirt Nike" data-category="T-Shirt">
+   <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=85" alt="T-Shirt Nike">
+   <h3>T-Shirt Nike</h3>
+   <p class="price">Preço: <strong>20.000 Kz</strong></p>
+   <button class="order-btn" data-product="T-Shirt Nike" data-price="20.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="Casaco Moderno" data-category="Casacos">
+   <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=500&q=85" alt="Casaco Moderno">
+   <h3>Casaco Moderno</h3>
+   <p class="price">Preço: <strong>50.000 Kz</strong></p>
+   <button class="order-btn" data-product="Casaco Moderno" data-price="50.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="Calção Desportivo" data-category="Calções">
+   <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=500&q=85" alt="Calção Desportivo">
+   <h3>Calção Desportivo</h3>
+   <p class="price">Preço: <strong>25.000 Kz</strong></p>
+   <button class="order-btn" data-product="Calção Desportivo" data-price="25.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="Parte Escorno" data-category="Parte Escorno">
+   <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=500&q=85" alt="Parte Escorno">
+   <h3>Parte Escorno</h3>
+   <p class="price">Preço: <strong>30.000 Kz</strong></p>
+   <button class="order-btn" data-product="Parte Escorno" data-price="30.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="Calçado Desportivo" data-category="Calçados">
+   <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=85" alt="Calçado Desportivo">
+   <h3>Calçado Desportivo</h3>
+   <p class="price">Preço: <strong>60.000 Kz</strong></p>
+   <button class="order-btn" data-product="Calçado Desportivo" data-price="60.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="Boné Estiloso" data-category="Acessórios">
+   <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=500&q=85" alt="Boné Estiloso">
+   <h3>Boné Estiloso</h3>
+   <p class="price">Preço: <strong>18.000 Kz</strong></p>
+   <button class="order-btn" data-product="Boné Estiloso" data-price="18.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <article class="product-card" data-name="Camisa Social" data-category="Chapéus & Camisas">
+   <img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=500&q=85" alt="Camisa Social">
+   <h3>Camisa Social</h3>
+   <p class="price">Preço: <strong>35.000 Kz</strong></p>
+   <button class="order-btn" data-product="Camisa Social" data-price="35.000 Kz"><span class="wa">◉</span> Encomendar</button>
+  </article>
+
+  <p class="empty" id="emptyMessage">Nenhum produto encontrado. Tente outra pesquisa.</p>
+ </div>
+</section>
+
+<section class="trust" id="sobre">
+ <div class="wrap trust-inner">
+  <div class="trust-item"><div class="ico">👍</div>Qualidade<br>Garantida</div>
+  <div class="trust-item"><div class="ico">✓</div>Compra Segura</div>
+  <div class="trust-item"><div class="ico">🚚</div>Entrega<br>em Luanda</div>
+  <div class="trust-item"><div class="ico">🎧</div>Atendimento<br>Personalizado</div>
+  <a class="trust-order" href="https://wa.me/244955873601" target="_blank" rel="noopener">
+   Faça já a sua encomenda pelo WhatsApp
+   <strong>◉ 955873601</strong>
+   Rápido • Fácil • Seguro
+  </a>
+ </div>
+</section>
+</main>
+
+<footer class="footer" id="contacto">
+ <div class="wrap footer-main">
+  <div class="footer-brand">CULTURA<br><span>AFRO-AMERICANA</span>
+   <small style="display:block;font:700 10px Montserrat;letter-spacing:1px;margin-top:5px">ROUPAS & ACESSÓRIOS DE MODAS</small>
+  </div>
+  <div class="footer-slogan">Moda que combina com você!</div>
+  <div class="footer-location">
+   📍 Luanda & Luanda<br>
+   <small>Encomendas em todo Angola</small><br>
+   <a href="https://wa.me/244955873601" target="_blank" rel="noopener">WhatsApp: 955873601</a>
+  </div>
+ </div>
+
+ <div class="wrap footer-bottom">
+  <span>© <span id="year">2027</span> Cultura Afro-Americana. Todos os direitos reservados.</span>
+  <span class="social">Siga-nos:
+   <a href="#" aria-label="Facebook">f</a>
+   <a href="#" aria-label="Instagram">◎</a>
+   <a href="#" aria-label="TikTok">♪</a>
+   <a href="#" aria-label="YouTube">▶</a>
+  </span>
+ </div>
+</footer>
+
+<script>
+/* WHATSAPP DA LOJA */
+const WHATSAPP_NUMBER = '244955873601';
+
+/* ENCOMENDAR PRODUTOS */
+function orderOnWhatsApp(product, price) {
+ const message = `Olá! Quero fazer uma encomenda na Cultura Afro-Americana.
+
+Produto: ${product}
+Preço anunciado: ${price}
+
+Por favor, confirmem a disponibilidade e as opções de entrega.
+Obrigado!`;
+
+ window.open(
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+  '_blank',
+  'noopener'
+ );
+}
+
+document.querySelectorAll('.order-btn').forEach(button => {
+ button.addEventListener('click', () => {
+  orderOnWhatsApp(button.dataset.product, button.dataset.price);
+ });
+});
+
+/* PESQUISA DE PRODUTOS */
+const searchInput = document.getElementById('searchInput');
+const products = [...document.querySelectorAll('.product-card')];
+const emptyMessage = document.getElementById('emptyMessage');
+
+function filterProducts(query) {
+ const normalized = query.trim().toLocaleLowerCase('pt');
+ let visible = 0;
+
+ products.forEach(card => {
+  const matches = `${card.dataset.name} ${card.dataset.category}`
+   .toLocaleLowerCase('pt').includes(normalized);
+
+  card.style.display = matches ? '' : 'none';
+  if (matches) visible++;
+ });
+
+ emptyMessage.style.display = visible ? 'none' : 'block';
+ document.getElementById('produtos').scrollIntoView({behavior:'smooth'});
+}
+
+document.getElementById('searchForm').addEventListener('submit', event => {
+ event.preventDefault();
+ filterProducts(searchInput.value);
+});
+
+/* FILTRO POR CATEGORIA */
+document.querySelectorAll('.category-card').forEach(card => {
+ card.addEventListener('click', () => {
+  const category = card.dataset.category;
+  searchInput.value = category;
+
+  setTimeout(() => {
+   products.forEach(product => {
+    product.style.display = product.dataset.category === category ? '' : 'none';
+   });
+
+   const visible = products.some(product => product.dataset.category === category);
+   emptyMessage.style.display = visible ? 'none' : 'block';
+  }, 0);
+ });
+});
+
+/* ANO AUTOMATICO */
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
