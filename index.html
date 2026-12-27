@@ -8,193 +8,148 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Pacifico&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root {
+      --navy: #041336;
+      --navy-dark: #020b22;
+      --red: #e10613;
+      --green-wa: #22c55e;
+      --border: #d9e1ec;
+      --text: #0f172a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; background: #f4f7fb; color: var(--text); overflow-x: hidden; }
+
+    .top-header {
+      background: linear-gradient(90deg, #020b22 0%, #061c4f 55%, #020b22 100%);
+      border-bottom: 3px solid var(--red);
+      position: sticky; top: 0; z-index: 1000;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+    }
+    .header-inner {
+      max-width: 1440px; margin: 0 auto; padding: 10px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .brand-logo { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
+    .logo-title { font-family: 'Anton', sans-serif; font-size: 26px; color: #fff; letter-spacing: 1px; }
+    .logo-sub-main { font-weight: 900; font-style: italic; font-size: 13px; color: var(--red); }
+    .logo-sub-tag { font-size: 8px; font-weight: 700; color: #e2e8f0; letter-spacing: 0.6px; }
+
+    .main-nav { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .nav-link {
+      color: #fff; text-decoration: none; font-size: 12px; font-weight: 700;
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      padding: 6px 8px; border-bottom: 3px solid transparent;
+    }
+    .nav-link.active, .nav-link:hover { border-bottom-color: var(--red); }
+
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .search-box { display: flex; align-items: center; background: #fff; border-radius: 6px; overflow: hidden; border: 2px solid #cbd5e1; }
+    .search-box input { border: none; outline: none; padding: 7px 10px; font-size: 12px; width: 155px; font-family: inherit; }
+    .search-box button { background: var(--red); color: #fff; border: none; padding: 8px 11px; cursor: pointer; }
+
+    .whatsapp-top-btn {
+      display: inline-flex; align-items: center; gap: 7px; background: var(--green-wa); color: #fff;
+      text-decoration: none; font-weight: 900; font-size: 15px; padding: 6px 12px;
+      border-radius: 999px; border: 2px solid #bbf7d0; white-space: nowrap;
+    }
+
+    .hero-section {
+      position: relative; min-height: 440px;
+      background: radial-gradient(circle at 25% 45%, #c8102e 0%, #091b4c 48%, #02081c 100%);
+      display: flex; align-items: center; overflow: hidden;
+    }
+    .hero-overlay {
+      width: 100%; max-width: 1440px; margin: 0 auto; padding: 36px 24px;
+      display: flex; justify-content: flex-end;
+    }
+    .hero-content {
+      width: 100%; max-width: 640px; background: rgba(2,11,34,0.78);
+      border-radius: 16px; padding: 24px 28px; border: 1px solid rgba(255,255,255,0.2); text-align: center;
+    }
+    .hero-title-top { font-family: 'Anton', sans-serif; font-size: clamp(40px, 6vw, 72px); color: #fff; line-height: 0.98; }
+    .hero-title-mid { font-weight: 900; font-style: italic; font-size: clamp(28px, 4.4vw, 52px); color: var(--red); -webkit-text-stroke: 1.5px #fff; }
+    .hero-subtitle-line { margin-top: 6px; font-size: clamp(12px, 1.6vw, 18px); font-weight: 800; color: #f8fafc; letter-spacing: 1.5px; border-top: 2px solid rgba(255,255,255,0.5); border-bottom: 2px solid rgba(255,255,255,0.5); padding: 4px 0; }
+    .hero-bottom-row { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .hero-script { font-family: 'Pacifico', cursive; font-size: clamp(24px, 3vw, 36px); color: #fff; text-align: left; }
+    .hero-script span { color: #ff2a37; }
+    .hero-checks { list-style: none; text-align: left; display: flex; flex-direction: column; gap: 7px; color: #fff; font-weight: 700; font-size: 14px; }
+    .check-circle { width: 22px; height: 22px; border-radius: 50%; background: var(--red); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; margin-right: 6px; }
+    .btn-comprar-agora {
+      margin-top: 20px; display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(180deg, #ff1f2d 0%, #b90410 100%); color: #fff;
+      text-decoration: none; font-weight: 900; font-size: 20px; padding: 12px 32px;
+      border-radius: 999px; border: 3px solid #fff;
+    }
+
+    .catalog-section { max-width: 1440px; margin: 0 auto; padding: 24px 16px; }
+    .section-ribbon-wrap { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 18px; }
+    .section-ribbon { background: linear-gradient(90deg, #041336 0%, #0d3282 50%, #041336 100%); color: #fff; font-style: italic; font-weight: 900; font-size: clamp(20px, 2.5vw, 30px); padding: 8px 42px; border-radius: 6px; border: 2px solid #cbd5e1; }
+    .ribbon-star { color: var(--red); font-size: 22px; }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
+    .category-card, .product-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 8px;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      box-shadow: 0 3px 10px rgba(4,19,54,0.08);
+    }
+    .card-img-box {
+      width: 100%; aspect-ratio: 1 / 1; background: #eef2f7; border-radius: 8px; overflow: hidden;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 8px; position: relative;
+    }
+    .card-img-box img { width: 100%; height: 100%; object-fit: cover; }
+    .card-title, .product-name { font-size: 13px; font-weight: 800; color: var(--navy); margin-bottom: 6px; min-height: 32px; display: flex; align-items: center; justify-content: center; }
+    .product-price { font-size: 12px; color: #1e293b; margin-bottom: 8px; }
+    .product-price strong { color: var(--red); font-weight: 900; }
+
+    .btn-ver-produtos, .btn-encomendar {
+      width: 100%; background: linear-gradient(180deg, #ff1e2d 0%, #c80512 100%); color: #fff;
+      border: none; text-decoration: none; border-radius: 999px; padding: 7px 10px;
+      font-size: 11px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    }
+    .btn-encomendar i { color: #4ade80; font-size: 14px; }
+
+    .trust-banner {
+      margin-top: 24px;
+      background: linear-gradient(90deg, #031130 0%, #092463 58%, #c80512 58%, #e10613 100%);
+      color: #fff; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    }
+    .trust-left { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+    .trust-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; font-size: 12px; font-weight: 800; }
+    .trust-icon { width: 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: 22px; }
+    .trust-whatsapp-box { background: var(--navy-dark); border: 3px solid #facc15; border-radius: 16px; padding: 10px 26px; color: #fff; text-decoration: none; text-align: center; }
+    .trust-wa-main { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 32px; font-weight: 900; }
+    .trust-wa-main i { color: var(--green-wa); }
+
+    .site-footer { background: #02091d; color: #fff; }
+    .footer-top { max-width: 1440px; margin: 0 auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.15); }
+    .footer-brand-name { font-family: 'Anton', sans-serif; font-size: 28px; line-height: 1; }
+    .footer-brand-mid { font-weight: 900; font-style: italic; color: var(--red); font-size: 16px; }
+    .footer-slogan { font-family: 'Pacifico', cursive; font-size: clamp(22px, 3vw, 34px); }
+    .footer-bottom { max-width: 1440px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .footer-socials { display: flex; align-items: center; gap: 10px; }
+    .footer-socials a { width: 28px; height: 28px; border-radius: 50%; background: #2563eb; color: #fff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+
+    @media (max-width: 1200px) { .cards-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (max-width: 768px) {
+      .hero-overlay { justify-content: center; padding: 24px 14px; }
+      .trust-banner { background: linear-gradient(180deg, #031130 0%, #092463 60%, #c80512 60%, #e10613 100%); justify-content: center; }
+      .footer-top, .footer-bottom { justify-content: center; text-align: center; }
+    }
+    @media (max-width: 560px) { .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
 </head>
 <body>
-  <!-- TOP HEADER -->
   <header class="top-header" id="inicio">
     <div class="header-inner">
-      <a href="#inicio" class="brand-logo" aria-label="Cultura Afro-Americana">
-        <img src="assets/logo.png" alt="Cultura Afro-Americana" class="brand-logo-img" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';" />
-        <div id="logoFallback" class="logo-fallback" style="display:none;">
-          <span class="logo-title">CULTURA</span>
-          <span class="logo-sub-main">AFRO-AMERICANA</span>
-          <span class="logo-sub-tag">ROUPAS &amp; ACESSÓRIOS DE MODAS</span>
-        </div>
+      <a href="#inicio" class="brand-logo">
+        <span class="logo-title">CULTURA</span>
+        <span class="logo-sub-main">AFRO-AMERICANA</span>
+        <span class="logo-sub-tag">ROUPAS &amp; ACESSÓRIOS DE MODAS</span>
       </a>
 
-      <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#inicio" class="nav-link active">
-          <i class="fa-solid fa-house"></i>
-          <span>Início</span>
-        </a>
-        <a href="#categorias" class="nav-link">
-          <i class="fa-solid fa-border-all"></i>
-          <span>Categorias</span>
-        </a>
-        <a href="#produtos" class="nav-link">
-          <i class="fa-solid fa-bag-shopping"></i>
-          <span>Produtos</span>
-        </a>
-        <a href="#sobre" class="nav-link">
-          <i class="fa-solid fa-circle-info"></i>
-          <span>Sobre Nós</span>
-        </a>
-        <a href="#contacto" class="nav-link">
-          <i class="fa-solid fa-envelope"></i>
-          <span>Contacto</span>
-        </a>
-      </nav>
-
-      <div class="header-actions">
-        <form class="search-box" id="searchForm" onsubmit="return false;">
-          <input type="text" id="searchInput" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos" />
-          <button type="submit" aria-label="Pesquisar">
-            <i class="fa-solid fa-magnifying-glass"></i>
-          </button>
-        </form>
-
-        <a
-          href="https://wa.me/244955873601?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20uma%20encomenda%20na%20Cultura%20Afro-Americana."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="whatsapp-top-btn"
-        >
-          <i class="fa-brands fa-whatsapp"></i>
-          <span>955873601</span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <!-- HERO BANNER -->
-  <section class="hero-section">
-    <img src="assets/hero-banner.png" alt="Cultura Afro-Americana - Vista o seu estilo com orgulho" class="hero-bg-img" onerror="this.style.display='none';" />
-    <div class="hero-overlay">
-      <div class="hero-content">
-        <div class="hero-headline-wrap">
-          <h1 class="hero-title-top">CULTURA</h1>
-          <div class="hero-title-mid">AFRO-AMERICANA</div>
-          <div class="hero-subtitle-line">ROUPAS &amp; ACESSÓRIOS DE MODAS</div>
-        </div>
-
-        <div class="hero-bottom-row">
-          <div class="hero-script">
-            Vista o seu estilo,<br />
-            <span>com orgulho!</span>
-          </div>
-
-          <ul class="hero-checks">
-            <li><span class="check-circle"><i class="fa-solid fa-check"></i></span> Qualidade Garantida</li>
-            <li><span class="check-circle"><i class="fa-solid fa-check"></i></span> Moda Atual</li>
-            <li><span class="check-circle"><i class="fa-solid fa-check"></i></span> Preços Acessíveis</li>
-            <li><span class="check-circle"><i class="fa-solid fa-check"></i></span> Entrega Rápida</li>
-          </ul>
-        </div>
-
-        <a
-          href="https://wa.me/244955873601?text=Ol%C3%A1%2C%20quero%20comprar%20agora%20na%20Cultura%20Afro-Americana!"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-comprar-agora"
-        >
-          <i class="fa-solid fa-cart-shopping"></i>
-          <span>COMPRAR AGORA</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- NOSSAS CATEGORIAS -->
-  <section class="catalog-section" id="categorias">
-    <div class="section-ribbon-wrap">
-      <span class="ribbon-star"><i class="fa-solid fa-star"></i></span>
-      <h2 class="section-ribbon">Nossas Categorias</h2>
-      <span class="ribbon-star"><i class="fa-solid fa-star"></i></span>
-    </div>
-
-    <div class="cards-grid" id="categoriesGrid">
-      <article class="category-card" data-category="Calças">
-        <div class="card-img-box">
-          <img src="assets/cat-calcas.png" alt="Calças" />
-        </div>
-        <h3 class="card-title">Calças</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Calças')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="T'SHIRT">
-        <div class="card-img-box">
-          <img src="assets/cat-tshirt.png" alt="T'SHIRT" />
-        </div>
-        <h3 class="card-title">T'SHIRT</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('T\'SHIRT')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="Casacos">
-        <div class="card-img-box">
-          <img src="assets/cat-casacos.png" alt="Casacos" />
-        </div>
-        <h3 class="card-title">Casacos</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Casacos')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="Calções">
-        <div class="card-img-box">
-          <img src="assets/cat-calcoes.png" alt="Calções" />
-        </div>
-        <h3 class="card-title">Calções</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Calções')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="Parte Escorno">
-        <div class="card-img-box">
-          <img src="assets/cat-parte-escorno.png" alt="Parte Escorno" />
-        </div>
-        <h3 class="card-title">Parte Escorno</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Parte Escorno')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="Calçados">
-        <div class="card-img-box">
-          <img src="assets/cat-calcados.png" alt="Calçados" />
-        </div>
-        <h3 class="card-title">Calçados</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Calçados')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="Acessórios">
-        <div class="card-img-box">
-          <img src="assets/cat-acessorios.png" alt="Acessórios" />
-        </div>
-        <h3 class="card-title">Acessórios</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Acessórios')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-
-      <article class="category-card" data-category="Chapéus & Camisas">
-        <div class="card-img-box">
-          <img src="assets/cat-chapeus-camisas.png" alt="Chapéus & Camisas" />
-        </div>
-        <h3 class="card-title">Chapéus &amp; Camisas</h3>
-        <button type="button" class="btn-ver-produtos" onclick="filterByCategory('Chapéus & Camisas')">
-          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </article>
-    </div>
-  </section>
-
-  <!-- PRODUTOS EM DESTAQUE -->
-  <section class="catalog-section"
+      <nav class="main-nav">
+        <a href="#inicio" class="nav-link active"><i class="fa-solid fa-house"></i><span>Início</span></a>
+        <a href="#categorias" class="nav-link"><i class="fa-solid fa-border-all"></i><span>Categorias</span></a>
+        <a href="#produtos" class="nav-link"><i class="fa-solid fa-bag-shopping"></i><span>Produtos</span></a>
