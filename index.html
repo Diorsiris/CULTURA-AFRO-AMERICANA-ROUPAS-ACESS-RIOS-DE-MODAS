@@ -1,1089 +1,1072 @@
 
 <!DOCTYPE html>
-<html lang="pt-AO">
+<html lang="pt">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071238">
-<meta name="description" content="Cultura Afro-Americana - Loja online de roupas e acessórios de moda.">
-<title>CULTURA AFRO-AMERICANA | Loja Online</title>
-
+<title>Cultura Afro-Americana | Roupas & Acessórios</title>
+<meta name="description" content="Cultura Afro-Americana - Roupas e acessórios de moda. Encomendas para todo Angola.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --azul:#071238;
-  --azul2:#10265f;
-  --vermelho:#ed1728;
-  --verde:#16bd58;
-  --branco:#fff;
-  --cinza:#f3f5fa;
-  --borda:#d7ddeb;
-  --texto:#101525;
+  --azul: #071238;
+  --azul2: #10265f;
+  --vermelho: #ed1728;
+  --branco: #ffffff;
+  --cinza: #f2f3f8;
+  --verde: #16bd55;
 }
 
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html { scroll-behavior:smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  background:var(--cinza);
-  color:var(--texto);
-  font-family:'Montserrat',Arial,sans-serif;
-  overflow-x:hidden;
+  font-family: 'Montserrat', sans-serif;
+  background: #f5f6fa;
+  color: #101010;
+  overflow-x: hidden;
 }
 
-a { text-decoration:none; color:inherit; }
-button,input { font-family:inherit; }
-img { max-width:100%; }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
-.container {
-  width:95%;
-  max-width:1450px;
-  margin:auto;
+button, input {
+  font-family: inherit;
 }
 
 /* CABEÇALHO */
 
-.header {
-  background:var(--azul);
-  color:white;
-  border-bottom:2px solid #aab4d1;
-  position:relative;
-  z-index:10;
+header {
+  width: 100%;
+  background: var(--azul);
+  color: white;
+  border-bottom: 2px solid #243b78;
 }
 
-.header-content {
-  min-height:100px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+.topo {
+  max-width: 1500px;
+  min-height: 100px;
+  margin: auto;
+  padding: 8px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .logo {
-  display:flex;
-  align-items:center;
-  gap:10px;
-  min-width:260px;
+  display: flex;
+  align-items: center;
+  min-width: 270px;
 }
 
-.logo-img {
-  width:72px;
-  height:72px;
-  object-fit:contain;
-  object-position:center;
-  flex-shrink:0;
+.logo img {
+  width: 100%;
+  max-width: 330px;
+  height: 82px;
+  object-fit: contain;
+  object-position: left center;
 }
 
-.logo-placeholder {
-  width:65px;
-  height:65px;
-  border-radius:50%;
-  background:linear-gradient(135deg,#fff,#e7192b,#071238);
-  display:grid;
-  place-items:center;
-  font-size:28px;
-  font-weight:900;
-  color:white;
-  border:2px solid white;
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
 }
 
-.logo-text {
-  font-family:'Oswald',sans-serif;
-  font-size:29px;
-  font-weight:700;
-  font-style:italic;
-  line-height:.95;
-  color:#fff;
+.menu a {
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 5px;
+  border-bottom: 4px solid transparent;
+  transition: .2s;
 }
 
-.logo-text span {
-  display:block;
-  color:var(--vermelho);
-  font-size:23px;
+.menu a span {
+  font-size: 23px;
 }
 
-.logo-text small {
-  display:block;
-  color:#fff;
-  font-family:Montserrat,sans-serif;
-  font-size:9px;
-  font-style:normal;
-  letter-spacing:1px;
-  margin-top:5px;
+.menu a:hover,
+.menu a.ativo {
+  border-bottom-color: var(--vermelho);
 }
 
-.nav {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:25px;
+.topo-direita {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
 }
 
-.nav a {
-  color:white;
-  font-size:12px;
-  font-weight:800;
-  text-align:center;
-  padding:12px 5px 9px;
-  border-bottom:4px solid transparent;
-  transition:.2s;
+.pesquisa {
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
 
-.nav a:hover,
-.nav a.active {
-  border-bottom-color:var(--vermelho);
+.pesquisa input {
+  width: 190px;
+  height: 36px;
+  border: 0;
+  outline: none;
+  border-radius: 7px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-style: italic;
 }
 
-.nav .icon {
-  display:block;
-  font-size:22px;
-  margin-bottom:5px;
+.pesquisa button {
+  width: 38px;
+  height: 36px;
+  border: none;
+  border-radius: 7px;
+  background: var(--vermelho);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
 }
 
-.header-right {
-  display:flex;
-  flex-direction:column;
-  align-items:flex-end;
-  gap:9px;
+.telefone-topo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 25px;
+  font-weight: 900;
 }
 
-.search-box {
-  display:flex;
-  height:36px;
+.whatsapp-icone {
+  background: var(--verde);
+  color: white;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
 }
 
-.search-box input {
-  width:175px;
-  padding:8px 12px;
-  border:none;
-  outline:none;
-  border-radius:6px 0 0 6px;
-  font-size:11px;
+/* BANNER PRINCIPAL */
+
+.banner {
+  width: 100%;
+  background: var(--azul);
+  overflow: hidden;
 }
 
-.search-box button {
-  background:var(--vermelho);
-  border:none;
-  color:white;
-  width:40px;
-  font-size:19px;
-  cursor:pointer;
-  border-radius:0 6px 6px 0;
+.banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
-.header-whatsapp {
-  color:white;
-  font-weight:900;
-  font-size:23px;
-  display:flex;
-  align-items:center;
-  gap:8px;
+/* TÍTULOS DAS SECÇÕES */
+
+.titulo-seccao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 8px auto 12px;
+  text-align: center;
 }
 
-.whatsapp-icon {
-  display:inline-grid;
-  place-items:center;
-  background:var(--verde);
-  color:white;
-  width:32px;
-  height:32px;
-  border-radius:50%;
-  font-size:18px;
+.titulo-seccao h2 {
+  background: var(--azul2);
+  color: white;
+  font-family: 'Oswald', sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  font-style: italic;
+  padding: 5px 38px;
+  min-width: 300px;
+  border-radius: 0 0 18px 18px;
+  transform: skew(-5deg);
 }
 
-/* BANNER */
-
-.hero {
-  width:100%;
-  background:var(--azul);
-  overflow:hidden;
-}
-
-.hero img {
-  display:block;
-  width:100%;
-  height:auto;
-  object-fit:contain;
-  object-position:center;
-}
-
-/* TÍTULOS */
-
-.section {
-  padding:16px 0 8px;
-}
-
-.section-heading {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:15px;
-  margin-bottom:15px;
-}
-
-.section-heading h2 {
-  background:var(--azul2);
-  color:white;
-  font-family:'Oswald',sans-serif;
-  font-size:25px;
-  font-style:italic;
-  padding:7px 45px;
-  border-radius:0 0 15px 15px;
-  text-align:center;
-  box-shadow:0 4px 0 #d2d9e9;
-}
-
-.section-heading span {
-  color:var(--vermelho);
-  font-size:27px;
+.titulo-seccao span {
+  color: var(--vermelho);
+  font-size: 26px;
 }
 
 /* CATEGORIAS */
 
-.categories {
-  display:grid;
-  grid-template-columns:repeat(8,minmax(0,1fr));
-  gap:11px;
+.seccao {
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 18px 10px;
 }
 
-.category-card {
-  background:white;
-  border:1px solid var(--borda);
-  border-radius:10px;
-  padding:8px;
-  text-align:center;
-  box-shadow:0 3px 9px rgba(7,18,56,.07);
-  transition:.25s;
-  cursor:pointer;
+.categorias {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 10px;
 }
 
-.category-card:hover {
-  transform:translateY(-4px);
-  border-color:var(--vermelho);
+.categoria {
+  background: white;
+  border: 1px solid #d5d9e7;
+  border-radius: 10px;
+  padding: 7px;
+  text-align: center;
+  box-shadow: 0 2px 7px #00000010;
+  transition: .2s;
 }
 
-.category-card img {
-  display:block;
-  width:100%;
-  height:150px;
-  object-fit:contain;
-  object-position:center;
-  background:#fff;
-  border-radius:7px;
+.categoria:hover {
+  transform: translateY(-3px);
+  border-color: var(--vermelho);
 }
 
-.category-card h3 {
-  font-size:12px;
-  font-weight:900;
-  margin:8px 0;
-  min-height:28px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+.categoria img {
+  width: 100%;
+  height: 112px;
+  object-fit: contain;
+  display: block;
+  background: #f1f2f8;
+  border-radius: 7px;
 }
 
-.category-btn {
-  display:block;
-  background:linear-gradient(#ff3c47,#d80019);
-  color:white;
-  padding:7px 3px;
-  font-size:10px;
-  font-weight:900;
-  border-radius:20px;
+.categoria h3 {
+  font-size: 13px;
+  font-weight: 800;
+  margin: 6px 0;
+}
+
+.botao-ver {
+  display: block;
+  background: linear-gradient(#ff3434, #d90012);
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 20px;
+  padding: 7px 5px;
+  box-shadow: 0 2px 4px #00000020;
 }
 
 /* PRODUTOS */
 
-.products {
-  display:grid;
-  grid-template-columns:repeat(8,minmax(0,1fr));
-  gap:11px;
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 10px;
+  padding-bottom: 15px;
 }
 
-.product-card {
-  background:white;
-  border:1px solid var(--borda);
-  border-radius:10px;
-  padding:8px;
-  text-align:center;
-  box-shadow:0 3px 9px rgba(7,18,56,.07);
-  transition:.25s;
+.produto {
+  background: white;
+  border: 1px solid #d5d9e7;
+  border-radius: 10px;
+  padding: 7px;
+  text-align: center;
+  box-shadow: 0 2px 7px #00000010;
+  transition: .2s;
 }
 
-.product-card:hover {
-  transform:translateY(-4px);
-  box-shadow:0 7px 16px rgba(7,18,56,.12);
+.produto:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px #00000018;
 }
 
-.product-image {
-  display:block;
-  width:100%;
-  height:170px;
-  object-fit:contain;
-  object-position:center;
-  background:#fff;
-  border-radius:7px;
+.produto img {
+  width: 100%;
+  height: 130px;
+  display: block;
+  object-fit: contain;
+  background: #f1f2f8;
+  border-radius: 7px;
 }
 
-.product-name {
-  font-size:11px;
-  font-weight:900;
-  margin:7px 0 5px;
-  min-height:27px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+.produto h3 {
+  font-size: 12px;
+  font-weight: 800;
+  margin: 7px 0 4px;
+  min-height: 28px;
 }
 
-.product-price {
-  font-size:11px;
-  font-weight:700;
-  margin-bottom:9px;
+.preco {
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 7px;
 }
 
-.product-price strong { color:#a40012; }
-
-.order-button {
-  width:100%;
-  background:linear-gradient(#ff3843,#d90018);
-  color:white;
-  border:0;
-  border-radius:7px;
-  padding:8px 3px;
-  font-size:10px;
-  font-weight:900;
-  cursor:pointer;
-  transition:.2s;
+.preco strong {
+  color: #a00000;
 }
 
-.order-button:hover {
-  background:#b90012;
-  transform:scale(1.02);
+.encomendar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  border: none;
+  border-radius: 7px;
+  background: linear-gradient(#ff3535, #d90012);
+  color: white;
+  padding: 7px 3px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
 }
 
-.order-button span {
-  background:var(--verde);
-  display:inline-grid;
-  place-items:center;
-  width:17px;
-  height:17px;
-  border-radius:50%;
-  margin-right:4px;
-}
-
-.no-products {
-  display:none;
-  grid-column:1/-1;
-  text-align:center;
-  padding:25px;
-  font-weight:700;
+.encomendar span {
+  background: var(--verde);
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
 }
 
 /* VANTAGENS */
 
-.benefits {
-  background:linear-gradient(100deg,#071238,#102968);
-  color:white;
-  margin-top:18px;
+.vantagens {
+  background: var(--azul);
+  color: white;
+  padding: 15px 20px;
+  border-top: 3px solid #dce3ff;
+  border-bottom: 3px solid #dce3ff;
 }
 
-.benefits-content {
-  display:grid;
-  grid-template-columns:repeat(4,1fr) 2.1fr;
-  align-items:center;
-  gap:12px;
-  padding:18px 0;
+.vantagens-conteudo {
+  max-width: 1450px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 2.3fr;
+  align-items: center;
+  gap: 12px;
 }
 
-.benefit {
-  text-align:center;
-  font-size:12px;
-  font-weight:900;
-  line-height:1.4;
+.vantagem {
+  text-align: center;
+  font-weight: 800;
+  font-size: 13px;
 }
 
-.benefit-icon {
-  width:55px;
-  height:55px;
-  margin:0 auto 8px;
-  border-radius:50%;
-  background:white;
-  color:var(--azul);
-  display:grid;
-  place-items:center;
-  font-size:27px;
+.vantagem .icone {
+  width: 54px;
+  height: 54px;
+  background: white;
+  color: var(--azul);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 7px;
 }
 
-.benefit-whatsapp {
-  background:linear-gradient(110deg,#ed1728,#081638 30%);
-  border:3px solid #e51b2c;
-  border-radius:28px;
-  padding:12px 10px;
-  text-align:center;
-  color:white;
-  font-weight:800;
-  font-size:12px;
+.chamada-whatsapp {
+  background: linear-gradient(110deg, #ed1728, #071238 35%);
+  border: 3px solid var(--vermelho);
+  border-radius: 25px;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: white;
 }
 
-.benefit-whatsapp strong {
-  display:block;
-  font-size:clamp(20px,3vw,35px);
-  white-space:nowrap;
+.chamada-whatsapp .grande {
+  font-size: 52px;
+  background: var(--verde);
+  border-radius: 50%;
+  width: 68px;
+  height: 68px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chamada-whatsapp small {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.chamada-whatsapp strong {
+  display: block;
+  font-size: 31px;
+  line-height: 1.2;
+  font-weight: 900;
+}
+
+.chamada-whatsapp em {
+  font-size: 12px;
+  font-weight: 700;
 }
 
 /* RODAPÉ */
 
-.footer {
-  background:#06102e;
-  color:white;
-  border-top:3px solid #d8deed;
+footer {
+  background: var(--azul);
+  color: white;
 }
 
-.footer-main {
-  display:grid;
-  grid-template-columns:1fr 1.4fr 1fr;
-  align-items:center;
-  gap:20px;
-  padding:22px 0;
+.rodape-principal {
+  max-width: 1450px;
+  margin: auto;
+  padding: 18px 25px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  align-items: center;
+  gap: 15px;
 }
 
-.footer-logo {
-  font-family:'Oswald',sans-serif;
-  font-size:27px;
-  font-weight:700;
-  font-style:italic;
-  line-height:1;
+.rodape-logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 27px;
+  line-height: 1;
+  font-weight: 700;
+  font-style: italic;
 }
 
-.footer-logo span { color:var(--vermelho); }
-
-.footer-logo small {
-  display:block;
-  font-family:Montserrat,sans-serif;
-  font-size:9px;
-  margin-top:6px;
+.rodape-logo span {
+  color: var(--vermelho);
 }
 
-.footer-slogan {
-  text-align:center;
-  font-family:cursive;
-  font-size:25px;
-  font-style:italic;
+.slogan {
+  font-family: cursive;
+  font-size: 23px;
+  font-style: italic;
+  text-align: center;
+  border-left: 2px solid #28417d;
+  border-right: 2px solid #28417d;
+  padding: 12px;
 }
 
-.footer-location {
-  text-align:right;
-  font-size:13px;
-  font-weight:800;
-  line-height:1.8;
+.localizacao {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 800;
 }
 
-.footer-bottom {
-  border-top:1px solid #536080;
-  padding:11px 0;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-  font-size:10px;
+.localizacao p {
+  margin-top: 5px;
+  font-size: 12px;
 }
 
-.socials {
-  display:flex;
-  align-items:center;
-  gap:9px;
+.rodape-final {
+  border-top: 1px solid #66739a;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
 }
 
-.socials a {
-  display:grid;
-  place-items:center;
-  background:white;
-  color:var(--azul);
-  border-radius:50%;
-  width:25px;
-  height:25px;
-  font-size:14px;
-  font-weight:900;
+.redes {
+  display: flex;
+  align-items: center;
+  gap: 9px;
 }
 
-/* WHATSAPP FLUTUANTE */
+.redes a {
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--vermelho);
+  border-radius: 50%;
+  font-weight: 900;
+}
 
-.float-whatsapp {
-  position:fixed;
-  bottom:20px;
-  right:20px;
-  z-index:50;
-  width:57px;
-  height:57px;
-  background:#16bd58;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  color:white;
-  font-size:29px;
-  box-shadow:0 4px 15px rgba(0,0,0,.3);
+/* BOTÃO FLUTUANTE */
+
+.whatsapp-flutuante {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 999;
+  background: var(--verde);
+  color: white;
+  width: 57px;
+  height: 57px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  box-shadow: 0 3px 12px #0005;
 }
 
 /* TABLETS */
 
-@media(max-width:1100px) {
-  .categories,
-  .products {
-    grid-template-columns:repeat(4,minmax(0,1fr));
+@media (max-width: 1050px) {
+  .topo {
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
-  .nav { gap:12px; }
-
-  .benefits-content {
-    grid-template-columns:repeat(4,1fr);
+  .logo {
+    min-width: 220px;
+    justify-content: center;
   }
 
-  .benefit-whatsapp { grid-column:1/-1; }
+  .logo img {
+    object-position: center;
+  }
+
+  .categorias,
+  .produtos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .vantagens-conteudo {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .chamada-whatsapp {
+    grid-column: 1 / -1;
+  }
 }
 
 /* TELEMÓVEIS */
 
-@media(max-width:750px) {
-  .header-content {
-    flex-wrap:wrap;
-    padding:12px 0;
-    gap:12px;
+@media (max-width: 600px) {
+  .topo {
+    padding: 8px 10px;
+    gap: 8px;
   }
 
   .logo {
-    min-width:0;
-    flex:1;
+    width: 100%;
+    min-width: 0;
   }
 
-  .logo-img {
-    width:48px;
-    height:48px;
+  .logo img {
+    max-width: 290px;
+    height: 75px;
   }
 
-  .logo-text { font-size:21px; }
-  .logo-text span { font-size:17px; }
-  .logo-text small { font-size:7px; }
-
-  .logo-placeholder {
-    width:45px;
-    height:45px;
-    font-size:21px;
+  .menu {
+    width: 100%;
+    gap: 0;
+    justify-content: space-around;
   }
 
-  .nav {
-    width:100%;
-    order:3;
-    justify-content:space-between;
-    gap:3px;
+  .menu a {
+    font-size: 10px;
+    padding: 6px 3px;
   }
 
-  .nav a {
-    font-size:9px;
-    padding:8px 2px;
+  .menu a span {
+    font-size: 19px;
   }
 
-  .nav .icon { font-size:17px; }
-
-  .header-right { gap:5px; }
-  .search-box input { width:115px; }
-  .header-whatsapp { font-size:14px; }
-
-  .whatsapp-icon {
-    width:23px;
-    height:23px;
-    font-size:14px;
+  .topo-direita {
+    width: 100%;
+    align-items: center;
   }
 
-  .hero img {
-    width:100%;
-    height:auto;
-    object-fit:contain;
+  .pesquisa {
+    width: 100%;
+    justify-content: center;
   }
 
-  .section-heading h2 {
-    font-size:20px;
-    padding:7px 20px;
+  .pesquisa input {
+    width: min(75%, 300px);
   }
 
-  .section-heading span { font-size:20px; }
-
-  .categories,
-  .products {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:9px;
+  .telefone-topo {
+    font-size: 20px;
   }
 
-  .category-card img {
-    height:175px;
-    object-fit:contain;
+  .banner img {
+    width: 100%;
+    height: auto;
   }
 
-  .product-image {
-    height:195px;
-    object-fit:contain;
+  .seccao {
+    padding-left: 9px;
+    padding-right: 9px;
   }
 
-  .category-card h3,
-  .product-name { font-size:12px; }
-
-  .product-price { font-size:12px; }
-
-  .order-button {
-    padding:9px 4px;
-    font-size:11px;
+  .titulo-seccao {
+    gap: 7px;
+    margin-top: 10px;
   }
 
-  .benefits-content {
-    grid-template-columns:repeat(2,1fr);
-    padding:15px 0;
+  .titulo-seccao h2 {
+    min-width: 0;
+    font-size: 18px;
+    padding: 5px 18px;
   }
 
-  .benefit-whatsapp { grid-column:1/-1; }
-
-  .footer-main {
-    grid-template-columns:1fr;
-    text-align:center;
-    gap:15px;
+  .titulo-seccao span {
+    font-size: 19px;
   }
 
-  .footer-slogan { font-size:22px; }
-  .footer-location { text-align:center; }
-
-  .footer-bottom {
-    flex-direction:column;
-    text-align:center;
+  .categorias,
+  .produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
   }
 
-  .float-whatsapp {
-    width:48px;
-    height:48px;
-    font-size:24px;
-    right:12px;
-    bottom:12px;
+  .categoria img {
+    height: 125px;
+  }
+
+  .produto img {
+    height: 150px;
+  }
+
+  .categoria h3 {
+    font-size: 12px;
+  }
+
+  .produto h3 {
+    font-size: 12px;
+  }
+
+  .preco {
+    font-size: 11px;
+  }
+
+  .vantagens-conteudo {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 8px;
+  }
+
+  .vantagem {
+    font-size: 11px;
+  }
+
+  .vantagem .icone {
+    width: 45px;
+    height: 45px;
+    font-size: 23px;
+  }
+
+  .chamada-whatsapp {
+    grid-column: 1 / -1;
+    padding: 9px;
+    gap: 8px;
+  }
+
+  .chamada-whatsapp .grande {
+    width: 50px;
+    height: 50px;
+    font-size: 35px;
+  }
+
+  .chamada-whatsapp strong {
+    font-size: 23px;
+  }
+
+  .chamada-whatsapp small,
+  .chamada-whatsapp em {
+    font-size: 10px;
+  }
+
+  .rodape-principal {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .rodape-logo {
+    font-size: 24px;
+  }
+
+  .slogan {
+    font-size: 20px;
+    border: none;
+    border-top: 1px solid #28417d;
+    border-bottom: 1px solid #28417d;
+  }
+
+  .rodape-final {
+    flex-direction: column;
+    text-align: center;
+    font-size: 10px;
   }
 }
 
-/* TELEMÓVEIS PEQUENOS */
+@media (max-width: 360px) {
+  .menu a {
+    font-size: 9px;
+  }
 
-@media(max-width:360px) {
-  .logo-text { font-size:17px; }
-  .logo-text span { font-size:14px; }
-  .search-box input { width:90px; }
+  .categoria img {
+    height: 105px;
+  }
 
-  .category-card img { height:150px; }
-  .product-image { height:170px; }
-}
-
-/* IMAGENS SEM CORTES EM QUALQUER ECRÃ */
-
-img {
-  max-width:100%;
-}
-
-.logo-img,
-.hero img,
-.category-card img,
-.product-image {
-  object-fit:contain !important;
-  object-position:center center;
+  .produto img {
+    height: 125px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- CABEÇALHO -->
+<header>
+  <div class="topo">
 
-<header class="header" id="inicio">
-<div class="container header-content">
+    <a href="#inicio" class="logo">
+      <img src="imagens/logotipo.png" alt="Cultura Afro-Americana">
+    </a>
 
-  <a href="#inicio" class="logo">
-    <img src="imagens/logotipo.png"
-         class="logo-img"
-         alt="Cultura Afro-Americana"
-         onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+    <nav class="menu">
+      <a href="#inicio" class="ativo"><span>⌂</span>Início</a>
+      <a href="#categorias"><span>▦</span>Categorias</a>
+      <a href="#produtos"><span>♙</span>Produtos</a>
+      <a href="#sobre"><span>ⓘ</span>Sobre Nós</a>
+      <a href="#contacto"><span>✉</span>Contacto</a>
+    </nav>
 
-    <div class="logo-placeholder" style="display:none">★</div>
+    <div class="topo-direita">
+      <form class="pesquisa" id="formPesquisa">
+        <input type="search" id="pesquisar" placeholder="Pesquisar produtos...">
+        <button type="submit" aria-label="Pesquisar">⌕</button>
+      </form>
 
-    <div class="logo-text">
-      CULTURA
-      <span>AFRO-AMERICANA</span>
-      <small>ROUPAS & ACESSÓRIOS DE MODAS</small>
+      <a class="telefone-topo" href="https://wa.me/244955873601">
+        <span class="whatsapp-icone">☎</span>
+        955873601
+      </a>
     </div>
-  </a>
 
-  <nav class="nav">
-    <a href="#inicio" class="active">
-      <span class="icon">⌂</span>Início
-    </a>
-    <a href="#categorias">
-      <span class="icon">▦</span>Categorias
-    </a>
-    <a href="#produtos">
-      <span class="icon">▣</span>Produtos
-    </a>
-    <a href="#sobre">
-      <span class="icon">ⓘ</span>Sobre Nós
-    </a>
-    <a href="#contacto">
-      <span class="icon">✉</span>Contacto
-    </a>
-  </nav>
-
-  <div class="header-right">
-    <form class="search-box" id="searchForm">
-      <input type="search" id="searchInput"
-             placeholder="Pesquisar produtos...">
-      <button type="submit">⌕</button>
-    </form>
-
-    <a class="header-whatsapp"
-       href="https://wa.me/244955873601"
-       target="_blank" rel="noopener">
-      <span class="whatsapp-icon">◉</span>
-      955873601
-    </a>
   </div>
-
-</div>
 </header>
 
-<!-- BANNER PRINCIPAL -->
+<main id="inicio">
 
-<section class="hero">
-  <img src="imagens/banner-principal.jpg"
-       alt="Cultura Afro-Americana - Banner principal">
-</section>
+  <!-- BANNER PRINCIPAL: substitui a imagem manualmente -->
+  <section class="banner">
+    <a href="#produtos">
+      <img src="imagens/banner-principal.jpg" alt="Cultura Afro-Americana - Vista o seu estilo com orgulho">
+    </a>
+  </section>
 
-<!-- CATEGORIAS -->
+  <!-- CATEGORIAS -->
+  <section class="seccao" id="categorias">
 
-<section class="section container" id="categorias">
+    <div class="titulo-seccao">
+      <span>★</span>
+      <h2>Nossas Categorias</h2>
+      <span>★</span>
+    </div>
 
-<div class="section-heading">
-  <span>★</span>
-  <h2>Nossas Categorias</h2>
-  <span>★</span>
-</div>
+    <div class="categorias">
 
-<div class="categories">
+      <a href="#produtos" class="categoria" data-categoria="Calças">
+        <img src="imagens/categoria-calcas.jpg" alt="Calças">
+        <h3>Calças</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Calças">
-    <img src="imagens/categoria-calcas.jpg" alt="Calças">
-    <h3>Calças</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="T-Shirt">
+        <img src="imagens/categoria-tshirt.jpg" alt="T-Shirt">
+        <h3>T'SHIRT</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="T-Shirt">
-    <img src="imagens/categoria-tshirt.jpg" alt="T-shirts">
-    <h3>T'SHIRT</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="Casacos">
+        <img src="imagens/categoria-casacos.jpg" alt="Casacos">
+        <h3>Casacos</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Casacos">
-    <img src="imagens/categoria-casacos.jpg" alt="Casacos">
-    <h3>Casacos</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="Calções">
+        <img src="imagens/categoria-calcoes.jpg" alt="Calções">
+        <h3>Calções</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Calções">
-    <img src="imagens/categoria-calcoes.jpg" alt="Calções">
-    <h3>Calções</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="Parte Escorno">
+        <img src="imagens/categoria-parte-escorno.jpg" alt="Parte Escorno">
+        <h3>Parte Escorno</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Parte Escorno">
-    <img src="imagens/categoria-parte-escorno.jpg" alt="Parte Escorno">
-    <h3>Parte Escorno</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="Calçados">
+        <img src="imagens/categoria-calcados.jpg" alt="Calçados">
+        <h3>Calçados</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Calçados">
-    <img src="imagens/categoria-calcados.jpg" alt="Calçados">
-    <h3>Calçados</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="Acessórios">
+        <img src="imagens/categoria-acessorios.jpg" alt="Acessórios">
+        <h3>Acessórios</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Acessórios">
-    <img src="imagens/categoria-acessorios.jpg" alt="Acessórios">
-    <h3>Acessórios</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+      <a href="#produtos" class="categoria" data-categoria="Chapéus Camisas">
+        <img src="imagens/categoria-chapeus.jpg" alt="Chapéus e Camisas">
+        <h3>Chapéus & Camisas</h3>
+        <span class="botao-ver">Ver Produtos ➜</span>
+      </a>
 
-  <a class="category-card" href="#produtos" data-category="Chapéus & Camisas">
-    <img src="imagens/categoria-chapeus.jpg" alt="Chapéus e camisas">
-    <h3>Chapéus & Camisas</h3>
-    <span class="category-btn">Ver Produtos ➜</span>
-  </a>
+    </div>
+  </section>
 
-</div>
-</section>
+  <!-- PRODUTOS -->
+  <section class="seccao" id="produtos">
 
-<!-- PRODUTOS -->
+    <div class="titulo-seccao">
+      <span>★</span>
+      <h2>Produtos em Destaque</h2>
+      <span>★</span>
+    </div>
 
-<section class="section container" id="produtos">
+    <div class="produtos" id="listaProdutos">
 
-<div class="section-heading">
-  <span>★</span>
-  <h2>Produtos em Destaque</h2>
-  <span>★</span>
-</div>
+      <article class="produto" data-nome="Calça Jeans Premium" data-categoria="Calças">
+        <img src="imagens/produto-calca-jeans.jpg" alt="Calça Jeans Premium">
+        <h3>Calça Jeans Premium</h3>
+        <p class="preco">Preço: <strong>45.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Calça Jeans Premium" data-preco="45.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-<div class="products" id="productGrid">
+      <article class="produto" data-nome="T-Shirt Nike" data-categoria="T-Shirt">
+        <img src="imagens/produto-tshirt.jpg" alt="T-Shirt Nike">
+        <h3>T-Shirt Nike</h3>
+        <p class="preco">Preço: <strong>20.000 Kz</strong></p>
+        <button class="encomendar" data-produto="T-Shirt Nike" data-preco="20.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="Calça Jeans Premium" data-category="Calças">
-    <img src="imagens/produto-calca-jeans.jpg" class="product-image" alt="Calça Jeans Premium">
-    <h3 class="product-name">Calça Jeans Premium</h3>
-    <p class="product-price">Preço: <strong>45.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Calça Jeans Premium','45.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+      <article class="produto" data-nome="Casaco Moderno" data-categoria="Casacos">
+        <img src="imagens/produto-casaco.jpg" alt="Casaco Moderno">
+        <h3>Casaco Moderno</h3>
+        <p class="preco">Preço: <strong>50.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Casaco Moderno" data-preco="50.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="T-Shirt Nike" data-category="T-Shirt">
-    <img src="imagens/produto-tshirt.jpg" class="product-image" alt="T-Shirt Nike">
-    <h3 class="product-name">T-Shirt Nike</h3>
-    <p class="product-price">Preço: <strong>20.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('T-Shirt Nike','20.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+      <article class="produto" data-nome="Calção Desportivo" data-categoria="Calções">
+        <img src="imagens/produto-calcoes.jpg" alt="Calção Desportivo">
+        <h3>Calção Desportivo</h3>
+        <p class="preco">Preço: <strong>25.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Calção Desportivo" data-preco="25.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="Casaco Moderno" data-category="Casacos">
-    <img src="imagens/produto-casaco.jpg" class="product-image" alt="Casaco Moderno">
-    <h3 class="product-name">Casaco Moderno</h3>
-    <p class="product-price">Preço: <strong>50.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Casaco Moderno','50.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+      <article class="produto" data-nome="Parte Escorno" data-categoria="Parte Escorno">
+        <img src="imagens/produto-parte-escorno.jpg" alt="Parte Escorno">
+        <h3>Parte Escorno</h3>
+        <p class="preco">Preço: <strong>30.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Parte Escorno" data-preco="30.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="Calção Desportivo" data-category="Calções">
-    <img src="imagens/produto-calcoes.jpg" class="product-image" alt="Calção Desportivo">
-    <h3 class="product-name">Calção Desportivo</h3>
-    <p class="product-price">Preço: <strong>25.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Calção Desportivo','25.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+      <article class="produto" data-nome="Calçado Desportivo" data-categoria="Calçados">
+        <img src="imagens/produto-calcado.jpg" alt="Calçado Desportivo">
+        <h3>Calçado Desportivo</h3>
+        <p class="preco">Preço: <strong>60.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Calçado Desportivo" data-preco="60.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="Parte Escorno" data-category="Parte Escorno">
-    <img src="imagens/produto-parte-escorno.jpg" class="product-image" alt="Parte Escorno">
-    <h3 class="product-name">Parte Escorno</h3>
-    <p class="product-price">Preço: <strong>30.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Parte Escorno','30.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+      <article class="produto" data-nome="Boné Estiloso" data-categoria="Acessórios Chapéus">
+        <img src="imagens/produto-bone.jpg" alt="Boné Estiloso">
+        <h3>Boné Estiloso</h3>
+        <p class="preco">Preço: <strong>18.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Boné Estiloso" data-preco="18.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="Calçado Desportivo" data-category="Calçados">
-    <img src="imagens/produto-calcado.jpg" class="product-image" alt="Calçado Desportivo">
-    <h3 class="product-name">Calçado Desportivo</h3>
-    <p class="product-price">Preço: <strong>60.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Calçado Desportivo','60.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+      <article class="produto" data-nome="Camisa Social" data-categoria="Camisas">
+        <img src="imagens/produto-camisa.jpg" alt="Camisa Social">
+        <h3>Camisa Social</h3>
+        <p class="preco">Preço: <strong>35.000 Kz</strong></p>
+        <button class="encomendar" data-produto="Camisa Social" data-preco="35.000 Kz">
+          <span>☎</span> Encomendar
+        </button>
+      </article>
 
-  <article class="product-card" data-name="Boné Estiloso" data-category="Acessórios">
-    <img src="imagens/produto-bone.jpg" class="product-image" alt="Boné Estiloso">
-    <h3 class="product-name">Boné Estiloso</h3>
-    <p class="product-price">Preço: <strong>18.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Boné Estiloso','18.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+    </div>
+  </section>
 
-  <article class="product-card" data-name="Camisa Social" data-category="Chapéus & Camisas">
-    <img src="imagens/produto-camisa.jpg" class="product-image" alt="Camisa Social">
-    <h3 class="product-name">Camisa Social</h3>
-    <p class="product-price">Preço: <strong>35.000 Kz</strong></p>
-    <button class="order-button" onclick="encomendar('Camisa Social','35.000 Kz')">
-      <span>◉</span> Encomendar
-    </button>
-  </article>
+</main>
 
-  <div class="no-products" id="noProducts">
-    Nenhum produto encontrado.
+<!-- VANTAGENS E WHATSAPP -->
+<section class="vantagens" id="sobre">
+  <div class="vantagens-conteudo">
+
+    <div class="vantagem">
+      <div class="icone">👍</div>
+      Qualidade<br>Garantida
+    </div>
+
+    <div class="vantagem">
+      <div class="icone">🛡</div>
+      Compra Segura
+    </div>
+
+    <div class="vantagem">
+      <div class="icone">🚚</div>
+      Entrega<br>em Luanda
+    </div>
+
+    <div class="vantagem">
+      <div class="icone">🎧</div>
+      Atendimento<br>Personalizado
+    </div>
+
+    <a class="chamada-whatsapp" href="https://wa.me/244955873601">
+      <span class="grande">☎</span>
+      <span>
+        <small>Faça já a sua encomenda pelo WhatsApp</small>
+        <strong>955873601</strong>
+        <em>Rápido • Fácil • Seguro</em>
+      </span>
+    </a>
+
   </div>
-
-</div>
-</section>
-
-<!-- VANTAGENS -->
-
-<section class="benefits" id="sobre">
-
-<div class="container benefits-content">
-
-  <div class="benefit">
-    <div class="benefit-icon">👍</div>
-    Qualidade<br>Garantida
-  </div>
-
-  <div class="benefit">
-    <div class="benefit-icon">🛡</div>
-    Compra Segura
-  </div>
-
-  <div class="benefit">
-    <div class="benefit-icon">🚚</div>
-    Entrega<br>em Luanda
-  </div>
-
-  <div class="benefit">
-    <div class="benefit-icon">⭐</div>
-    Melhor<br>Atendimento
-  </div>
-
-  <a class="benefit-whatsapp"
-     href="https://wa.me/244955873601"
-     target="_blank" rel="noopener">
-    FAÇA JÁ A SUA ENCOMENDA
-    <strong>955 873 601</strong>
-    Atendimento pelo WhatsApp
-  </a>
-
-</div>
 </section>
 
 <!-- RODAPÉ -->
+<footer id="contacto">
 
-<footer class="footer" id="contacto">
+  <div class="rodape-principal">
 
-<div class="container">
-
-  <div class="footer-main">
-
-    <div class="footer-logo">
-      CULTURA
+    <div class="rodape-logo">
+      CULTURA<br>
       <span>AFRO-AMERICANA</span>
-      <small>ROUPAS & ACESSÓRIOS DE MODAS</small>
+      <small style="display:block;font-size:11px;color:white;">
+        ROUPAS & ACESSÓRIOS DE MODAS
+      </small>
     </div>
 
-    <div class="footer-slogan">
-      O teu estilo, a tua identidade!
+    <div class="slogan">
+      Moda que combina com você!
     </div>
 
-    <div class="footer-location">
-      <div>📍 Huambo e Luanda</div>
-      <div>📞 972436887</div>
-      <div>WhatsApp: 955873601</div>
+    <div class="localizacao">
+      📍 Luanda & Huambo
+      <p>Encomendas em todo Angola</p>
+      <p>Contacto: 972436887</p>
     </div>
 
   </div>
 
-  <div class="footer-bottom">
-    <p>© <span id="year"></span> Cultura Afro-Americana. Todos os direitos reservados.</p>
+  <div class="rodape-final">
+    <p>© <span id="ano"></span> Cultura Afro-Americana. Todos os direitos reservados.</p>
 
-    <div class="socials">
-      <a href="https://wa.me/244955873601" target="_blank" aria-label="WhatsApp">W</a>
-      <a href="#inicio" aria-label="Início">⌂</a>
+    <div class="redes">
+      <span>Siga-nos:</span>
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">◎</a>
+      <a href="#" aria-label="TikTok">♪</a>
+      <a href="#" aria-label="YouTube">▶</a>
     </div>
   </div>
 
-</div>
 </footer>
 
-<!-- BOTÃO WHATSAPP FLUTUANTE -->
-
-<a class="float-whatsapp"
-   href="https://wa.me/244955873601"
-   target="_blank"
-   rel="noopener"
-   aria-label="Falar pelo WhatsApp">
-  ◉
+<a class="whatsapp-flutuante" href="https://wa.me/244955873601" aria-label="WhatsApp">
+  ☎
 </a>
 
-<!-- JAVASCRIPT -->
-
 <script>
-
-// NÚMERO DE WHATSAPP DA LOJA
 const numeroWhatsApp = "244955873601";
 
-// ENCOMENDAR PRODUTOS
-function encomendar(nome, preco) {
-  const mensagem =
-    `Olá! Gostaria de encomendar o seguinte produto:\n\n` +
-    `Produto: ${nome}\n` +
-    `Preço: ${preco}\n\n` +
-    `Gostaria de saber mais informações.`;
+// ENCOMENDAR PRODUTO
+document.querySelectorAll(".encomendar").forEach(botao => {
+  botao.addEventListener("click", () => {
+    const produto = botao.dataset.produto;
+    const preco = botao.dataset.preco;
 
-  const url =
-    "https://wa.me/" + numeroWhatsApp +
-    "?text=" + encodeURIComponent(mensagem);
+    const mensagem =
+      `Olá! Quero encomendar este produto:%0A%0A` +
+      `Produto: ${produto}%0A` +
+      `Preço: ${preco}%0A%0A` +
+      `Gostaria de saber mais informações.`;
 
-  window.open(url, "_blank");
-}
+    window.open(
+      `https://wa.me/${numeroWhatsApp}?text=${mensagem}`,
+      "_blank"
+    );
+  });
+});
 
 // PESQUISAR PRODUTOS
-const searchForm = document.getElementById("searchForm");
-const searchInput = document.getElementById("searchInput");
-const productCards = document.querySelectorAll(".product-card");
-const noProducts = document.getElementById("noProducts");
+const campoPesquisa = document.getElementById("pesquisar");
+const produtos = document.querySelectorAll(".produto");
 
 function pesquisarProdutos() {
-  const termo = searchInput.value
+  const termo = campoPesquisa.value
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .trim();
 
-  let encontrados = 0;
-
-  productCards.forEach(card => {
-    const nome = (card.dataset.name || "")
+  produtos.forEach(produto => {
+    const nome = produto.dataset.nome
       .toLowerCase()
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "");
 
-    const categoria = (card.dataset.category || "")
+    const categoria = produto.dataset.categoria
       .toLowerCase()
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "");
 
-    const corresponde =
-      nome.includes(termo) ||
-      categoria.includes(termo);
-
-    card.style.display = corresponde ? "" : "none";
-
-    if (corresponde) encontrados++;
+    produto.style.display =
+      nome.includes(termo) || categoria.includes(termo)
+      ? ""
+      : "none";
   });
-
-  noProducts.style.display =
-    encontrados === 0 ? "block" : "none";
 }
 
-searchForm.addEventListener("submit", function(e) {
-  e.preventDefault();
+document.getElementById("formPesquisa").addEventListener("submit", evento => {
+  evento.preventDefault();
   pesquisarProdutos();
-
-  document.getElementById("produtos")
-    .scrollIntoView({behavior:"smooth"});
+  document.getElementById("produtos").scrollIntoView({ behavior: "smooth" });
 });
 
-searchInput.addEventListener("input", pesquisarProdutos);
+campoPesquisa.addEventListener("input", pesquisarProdutos);
 
-// FILTRAR AO CLICAR NAS CATEGORIAS
-document.querySelectorAll(".category-card").forEach(card => {
-  card.addEventListener("click", function() {
-    searchInput.value = this.dataset.category;
+// FILTRAR POR CATEGORIA
+document.querySelectorAll(".categoria").forEach(categoria => {
+  categoria.addEventListener("click", () => {
+    const nomeCategoria = categoria.dataset.categoria
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+
+    campoPesquisa.value = nomeCategoria;
     pesquisarProdutos();
   });
 });
 
 // ANO AUTOMÁTICO
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
+document.getElementById("ano").textContent = new Date().getFullYear();
 </script>
 
 </body>
