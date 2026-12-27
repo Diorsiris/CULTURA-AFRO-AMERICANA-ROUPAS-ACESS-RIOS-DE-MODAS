@@ -4,1450 +4,265 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050d2d">
-<title>CULTURA AFRO-AMERICANA | Loja Oficial</title>
+<meta name="theme-color" content="#050b35">
+
+<title>Cultura Afro-Americana | Roupas e Acessórios</title>
 
 <style>
-:root {
-  --azul:#050d2d;
-  --azul2:#102e79;
-  --vermelho:#e51d2a;
-  --branco:#ffffff;
-  --verde:#09a34e;
-}
-
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html {
-  scroll-behavior:smooth;
+html, body {
+    width: 100%;
+    min-height: 100%;
+    background: #050b35;
+    font-family: Arial, sans-serif;
 }
 
 body {
-  font-family:Arial,Helvetica,sans-serif;
-  background:#f4f5f9;
-  color:#151515;
+    overflow-x: hidden;
 }
 
-a {
-  text-decoration:none;
-  color:inherit;
+.site {
+    width: 100%;
+    max-width: 1600px;
+    margin: auto;
+    position: relative;
+    line-height: 0;
 }
 
-button,input {
-  font-family:inherit;
+.site img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-/* CABEÇALHO */
-
-.topbar {
-  background:#030925;
-  color:white;
-  padding:8px 4%;
-  display:flex;
-  justify-content:space-between;
-  font-size:12px;
+.hotspot {
+    position: absolute;
+    display: block;
+    z-index: 5;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.topbar strong {
-  color:white;
+.hotspot:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
 }
 
-header {
-  background:var(--azul);
-  color:white;
-  position:sticky;
-  top:0;
-  z-index:100;
-  box-shadow:0 3px 12px #0003;
+/* MENU SUPERIOR */
+
+.inicio {
+    left: 34%;
+    top: 1.3%;
+    width: 4.5%;
+    height: 5.2%;
 }
 
-.navbar {
-  max-width:1450px;
-  margin:auto;
-  min-height:85px;
-  padding:10px 20px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
+.categorias {
+    left: 39.2%;
+    top: 1.3%;
+    width: 6%;
+    height: 5.2%;
 }
 
-.brand {
-  display:flex;
-  align-items:center;
-  gap:10px;
-  min-width:230px;
+.produtos {
+    left: 46.2%;
+    top: 1.3%;
+    width: 6%;
+    height: 5.2%;
 }
 
-.brand-icon {
-  width:57px;
-  height:57px;
-  border-radius:50%;
-  background:linear-gradient(135deg,#1646ad,#e51d2a);
-  display:grid;
-  place-items:center;
-  font-size:30px;
-  border:2px solid white;
+.sobre {
+    left: 54.5%;
+    top: 1.3%;
+    width: 6.5%;
+    height: 5.2%;
 }
 
-.brand-name {
-  font-size:19px;
-  font-weight:1000;
-  font-style:italic;
-  line-height:1;
+.contacto {
+    left: 62%;
+    top: 1.3%;
+    width: 7%;
+    height: 5.2%;
 }
 
-.brand-name span {
-  color:#ff303b;
+/* PESQUISA */
+
+.pesquisa {
+    left: 73%;
+    top: 1.4%;
+    width: 16%;
+    height: 3.5%;
 }
 
-.brand small {
-  font-size:9px;
-  letter-spacing:1px;
+/* WHATSAPP DO CABEÇALHO */
+
+.whatsapp-topo {
+    left: 82%;
+    top: 4.5%;
+    width: 17%;
+    height: 3.5%;
 }
 
-.menu {
-  display:flex;
-  gap:22px;
-  align-items:center;
-}
+/* COMPRAR AGORA */
 
-.menu a {
-  font-size:13px;
-  font-weight:bold;
-  padding:12px 0;
-  border-bottom:3px solid transparent;
-}
-
-.menu a:hover {
-  border-color:var(--vermelho);
-}
-
-.nav-right {
-  display:flex;
-  align-items:center;
-  gap:7px;
-}
-
-.search {
-  padding:11px;
-  width:170px;
-  border:0;
-  border-radius:5px;
-  outline:none;
-}
-
-.search-btn,.cart-btn,.mobile-menu {
-  background:var(--vermelho);
-  color:white;
-  border:0;
-  border-radius:5px;
-  padding:11px 13px;
-  font-weight:bold;
-  cursor:pointer;
-}
-
-.mobile-menu {
-  display:none;
-}
-
-.whatsapp-number {
-  font-size:19px;
-  font-weight:900;
-  white-space:nowrap;
-}
-
-/* BANNER PRINCIPAL */
-
-.hero {
-  min-height:390px;
-  background:
-    linear-gradient(110deg,#06123b 10%,#10347f 55%,#a10b20 100%);
-  color:white;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
-  position:relative;
-  padding:45px 6%;
-}
-
-.hero::before {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:
-    repeating-linear-gradient(
-      135deg,
-      transparent 0 80px,
-      #ffffff08 80px 120px
-    );
-}
-
-.hero-content {
-  position:relative;
-  z-index:2;
-  max-width:650px;
-}
-
-.hero-label {
-  display:inline-block;
-  border:1px solid #ffffff80;
-  padding:8px 15px;
-  border-radius:30px;
-  font-size:12px;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-
-.hero h1 {
-  font-size:clamp(38px,6vw,75px);
-  line-height:.98;
-  margin:20px 0;
-  font-weight:1000;
-  font-style:italic;
-  text-transform:uppercase;
-}
-
-.hero h1 span {
-  color:#ff303b;
-}
-
-.hero p {
-  font-size:17px;
-  line-height:1.6;
-  color:#e1e8ff;
-  max-width:570px;
-}
-
-.hero-buttons {
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:25px;
-}
-
-.btn {
-  padding:14px 25px;
-  border-radius:30px;
-  font-weight:900;
-  display:inline-block;
-  cursor:pointer;
-}
-
-.btn-red {
-  background:var(--vermelho);
-  color:white;
-}
-
-.btn-white {
-  border:1px solid white;
-  color:white;
-}
-
-.hero-decoration {
-  position:absolute;
-  right:5%;
-  top:50%;
-  transform:translateY(-50%);
-  font-size:clamp(100px,20vw,240px);
-  opacity:.16;
-}
-
-/* BENEFÍCIOS */
-
-.benefits {
-  background:white;
-  max-width:1150px;
-  margin:-20px auto 0;
-  position:relative;
-  z-index:5;
-  border-radius:12px;
-  padding:20px;
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:12px;
-  box-shadow:0 5px 20px #0001;
-}
-
-.benefit {
-  text-align:center;
-  font-size:13px;
-  font-weight:bold;
-  color:var(--azul);
-}
-
-.benefit b {
-  display:block;
-  font-size:27px;
-  margin-bottom:5px;
-}
-
-/* CONTEÚDO */
-
-.container {
-  max-width:1450px;
-  margin:auto;
-  padding:35px 18px;
-}
-
-.section-title {
-  text-align:center;
-  margin-bottom:20px;
-}
-
-.section-title h2 {
-  display:inline-block;
-  background:var(--azul2);
-  color:white;
-  padding:10px 35px;
-  border-radius:0 0 12px 12px;
-  font-size:23px;
-  font-style:italic;
-}
-
-.section-title p {
-  color:#777;
-  margin-top:10px;
-  font-size:13px;
+.comprar {
+    left: 71.5%;
+    top: 35.5%;
+    width: 23%;
+    height: 4.5%;
 }
 
 /* CATEGORIAS */
 
-.categories {
-  display:grid;
-  grid-template-columns:repeat(8,minmax(0,1fr));
-  gap:10px;
-}
+.cat1 { left: 2.5%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat2 { left: 15.5%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat3 { left: 28.5%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat4 { left: 40.5%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat5 { left: 53%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat6 { left: 65%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat7 { left: 77%; top: 54.3%; width: 10.5%; height: 2.3%; }
+.cat8 { left: 89%; top: 54.3%; width: 9.5%; height: 2.3%; }
 
-.category {
-  background:white;
-  border:1px solid #d9dfed;
-  padding:8px;
-  border-radius:9px;
-  text-align:center;
-  cursor:pointer;
-  transition:.2s;
-}
+/* ENCOMENDAS DOS PRODUTOS */
 
-.category:hover {
-  transform:translateY(-5px);
-  border-color:var(--vermelho);
-}
+.prod1 { left: 2.5%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod2 { left: 15%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod3 { left: 28%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod4 { left: 40%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod5 { left: 52%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod6 { left: 64%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod7 { left: 76%; top: 74%; width: 10.5%; height: 2.2%; }
+.prod8 { left: 88%; top: 74%; width: 10.5%; height: 2.2%; }
 
-.category-image {
-  height:110px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:65px;
-  background:#f0f2f8;
-  border-radius:5px;
-}
+/* WHATSAPP INFERIOR */
 
-.category h3 {
-  font-size:12px;
-  margin:8px 0;
-}
-
-.category button {
-  background:var(--vermelho);
-  color:white;
-  border:0;
-  border-radius:20px;
-  padding:7px 12px;
-  font-size:10px;
-  font-weight:bold;
-  cursor:pointer;
-}
-
-/* PRODUTOS */
-
-.product-tools {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-  margin-bottom:18px;
-  flex-wrap:wrap;
-}
-
-.product-tools select {
-  padding:10px;
-  border:1px solid #ddd;
-  border-radius:6px;
-  background:white;
-}
-
-.products {
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:16px;
-}
-
-.product {
-  background:white;
-  border:1px solid #dce1ec;
-  border-radius:10px;
-  overflow:hidden;
-  box-shadow:0 4px 12px #0000000c;
-  transition:.2s;
-}
-
-.product:hover {
-  transform:translateY(-5px);
-  box-shadow:0 8px 20px #0002;
-}
-
-.product img {
-  width:100%;
-  height:210px;
-  object-fit:cover;
-  background:#eef0f5;
-}
-
-.product-info {
-  padding:12px;
-}
-
-.product h3 {
-  font-size:14px;
-  text-align:center;
-  margin-bottom:8px;
-}
-
-.product-category {
-  text-align:center;
-  color:#777;
-  font-size:11px;
-  margin-bottom:7px;
-}
-
-.product-price {
-  text-align:center;
-  font-size:16px;
-  font-weight:900;
-  margin-bottom:12px;
-}
-
-.product-price span {
-  color:#c00;
-}
-
-.order-btn {
-  width:100%;
-  padding:11px;
-  border:0;
-  border-radius:6px;
-  background:var(--vermelho);
-  color:white;
-  font-weight:900;
-  cursor:pointer;
-}
-
-.order-btn:hover {
-  background:#b9000b;
-}
-
-/* FAIXA WHATSAPP */
-
-.whatsapp-banner {
-  background:linear-gradient(100deg,#06133e,#153a91,#a40e20);
-  color:white;
-  padding:30px 5%;
-  display:grid;
-  grid-template-columns:repeat(4,1fr) 2fr;
-  gap:15px;
-  align-items:center;
-  margin-top:30px;
-}
-
-.whatsapp-banner .item {
-  text-align:center;
-  font-weight:bold;
-  font-size:13px;
-}
-
-.whatsapp-banner .item strong {
-  display:block;
-  font-size:27px;
-  margin-bottom:7px;
-}
-
-.whatsapp-call {
-  background:#06133e;
-  border:3px solid var(--vermelho);
-  border-radius:15px;
-  text-align:center;
-  padding:15px;
-  color:white;
-}
-
-.whatsapp-call strong {
-  display:block;
-  font-size:clamp(20px,3vw,35px);
-}
-
-/* RODAPÉ */
-
-footer {
-  background:#030a27;
-  color:white;
-}
-
-.footer-content {
-  max-width:1400px;
-  margin:auto;
-  padding:25px;
-  display:grid;
-  grid-template-columns:1fr 1.3fr 1fr;
-  align-items:center;
-  gap:20px;
-}
-
-.footer-brand {
-  font-size:24px;
-  font-weight:1000;
-  font-style:italic;
-}
-
-.footer-brand span {
-  color:#ff303b;
-}
-
-.footer-slogan {
-  text-align:center;
-  font-size:25px;
-  font-style:italic;
-  font-family:cursive;
-  border-left:1px solid #4562a2;
-  border-right:1px solid #4562a2;
-  padding:15px;
-}
-
-.footer-location {
-  text-align:center;
-  font-weight:bold;
-  line-height:1.7;
-}
-
-.copyright {
-  border-top:1px solid #ffffff40;
-  padding:12px;
-  text-align:center;
-  font-size:11px;
-  color:#ddd;
-}
-
-/* CARRINHO */
-
-.cart-panel {
-  display:none;
-  position:fixed;
-  inset:0;
-  background:#0009;
-  z-index:200;
-  justify-content:flex-end;
-}
-
-.cart-panel.active {
-  display:flex;
-}
-
-.cart-box {
-  width:min(420px,100%);
-  background:white;
-  height:100%;
-  overflow:auto;
-  padding:22px;
-}
-
-.cart-header {
-  display:flex;
-  justify-content:space-between;
-  margin-bottom:20px;
-}
-
-.cart-header button {
-  border:0;
-  background:#eee;
-  padding:7px 12px;
-  border-radius:50%;
-  cursor:pointer;
-}
-
-.cart-item {
-  border-bottom:1px solid #ddd;
-  padding:12px 0;
-  font-size:13px;
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-}
-
-.cart-total {
-  font-size:20px;
-  font-weight:900;
-  margin:20px 0;
-}
-
-.checkout {
-  width:100%;
-  padding:15px;
-  border:0;
-  background:var(--verde);
-  color:white;
-  border-radius:7px;
-  font-weight:900;
-  cursor:pointer;
-}
-
-.floating-whatsapp {
-  position:fixed;
-  right:17px;
-  bottom:17px;
-  background:#09a34e;
-  color:white;
-  padding:14px 18px;
-  border-radius:40px;
-  font-weight:900;
-  z-index:150;
-  box-shadow:0 5px 20px #0004;
+.whatsapp-inferior {
+    left: 62.5%;
+    top: 78%;
+    width: 36%;
+    height: 8.5%;
 }
 
 /* RESPONSIVIDADE */
 
-@media(max-width:1050px) {
-  .navbar {
-    flex-wrap:wrap;
-  }
+@media (max-width: 600px) {
+    .site {
+        width: 100%;
+    }
 
-  .categories {
-    grid-template-columns:repeat(4,1fr);
-  }
-
-  .products {
-    grid-template-columns:repeat(3,1fr);
-  }
-
-  .whatsapp-banner {
-    grid-template-columns:repeat(4,1fr);
-  }
-
-  .whatsapp-call {
-    grid-column:1/-1;
-  }
-}
-
-@media(max-width:700px) {
-  .topbar {
-    justify-content:center;
-  }
-
-  .topbar span:first-child {
-    display:none;
-  }
-
-  .navbar {
-    min-height:65px;
-    padding:8px 12px;
-    gap:8px;
-  }
-
-  .brand {
-    min-width:0;
-  }
-
-  .brand-icon {
-    width:42px;
-    height:42px;
-    font-size:22px;
-  }
-
-  .brand-name {
-    font-size:13px;
-  }
-
-  .brand small {
-    font-size:7px;
-  }
-
-  .menu {
-    display:none;
-    flex-direction:column;
-    width:100%;
-    order:5;
-    align-items:flex-start;
-    padding:10px;
-  }
-
-  .menu.open {
-    display:flex;
-  }
-
-  .menu a {
-    width:100%;
-    border-bottom:1px solid #ffffff30;
-  }
-
-  .mobile-menu {
-    display:block;
-  }
-
-  .whatsapp-number {
-    display:none;
-  }
-
-  .search {
-    width:105px;
-    font-size:11px;
-    padding:9px;
-  }
-
-  .search-btn {
-    padding:9px;
-  }
-
-  .hero {
-    min-height:340px;
-    padding:35px 20px;
-    text-align:center;
-    justify-content:center;
-  }
-
-  .hero h1 {
-    font-size:43px;
-  }
-
-  .hero p {
-    font-size:14px;
-  }
-
-  .hero-buttons {
-    justify-content:center;
-  }
-
-  .hero-decoration {
-    font-size:150px;
-    right:0;
-  }
-
-  .benefits {
-    margin:0 10px;
-    grid-template-columns:repeat(2,1fr);
-    padding:15px 8px;
-  }
-
-  .container {
-    padding:28px 10px;
-  }
-
-  .section-title h2 {
-    font-size:18px;
-    padding:9px 20px;
-  }
-
-  .categories {
-    grid-template-columns:repeat(2,1fr);
-    gap:9px;
-  }
-
-  .category-image {
-    height:120px;
-  }
-
-  .products {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:9px;
-  }
-
-  .product img {
-    height:155px;
-  }
-
-  .product-info {
-    padding:9px;
-  }
-
-  .product h3 {
-    font-size:12px;
-  }
-
-  .product-price {
-    font-size:14px;
-  }
-
-  .order-btn {
-    font-size:11px;
-    padding:10px 4px;
-  }
-
-  .whatsapp-banner {
-    grid-template-columns:repeat(2,1fr);
-    padding:20px 10px;
-    gap:15px;
-  }
-
-  .whatsapp-call {
-    grid-column:1/-1;
-  }
-
-  .footer-content {
-    grid-template-columns:1fr;
-    text-align:center;
-  }
-
-  .footer-slogan {
-    border:0;
-    border-top:1px solid #4562a2;
-    border-bottom:1px solid #4562a2;
-  }
-}
-
-@media(max-width:360px) {
-  .brand-name {
-    font-size:11px;
-  }
-
-  .search {
-    width:85px;
-  }
-
-  .product img {
-    height:130px;
-  }
+    .hotspot {
+        touch-action: manipulation;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
-  <span>Moda, atitude e personalidade em cada peça.</span>
-  <span>ENCOMENDAS: <strong>955 873 601</strong></span>
-</div>
+<main class="site">
 
-<header>
-<nav class="navbar">
+    <!-- IMAGEM ORIGINAL: NÃO ALTERAR -->
+    <img
+        src="cultura-afro-americana.png"
+        alt="Cultura Afro-Americana - Roupas e Acessórios de Modas"
+    >
 
-<a href="#inicio" class="brand">
-  <div class="brand-icon">🇺🇸</div>
-  <div>
-    <div class="brand-name">CULTURA<br><span>AFRO-AMERICANA</span></div>
-    <small>ROUPAS & ACESSÓRIOS DE MODA</small>
-  </div>
-</a>
+    <!-- MENU -->
+    <a class="hotspot inicio"
+       href="#"
+       aria-label="Início"></a>
 
-<div class="menu" id="menu">
-  <a href="#inicio">⌂ Início</a>
-  <a href="#categorias">▦ Categorias</a>
-  <a href="#produtos">▣ Produtos</a>
-  <a href="#sobre">● Sobre Nós</a>
-  <a href="#contacto">✉ Contacto</a>
-</div>
+    <a class="hotspot categorias"
+       href="#"
+       aria-label="Categorias"></a>
 
-<div class="nav-right">
-  <input class="search" id="search" placeholder="Pesquisar produtos...">
-  <button class="search-btn" onclick="renderProducts()">🔍</button>
-  <button class="cart-btn" onclick="openCart()">🛒 <span id="cartCount">0</span></button>
-  <button class="mobile-menu" onclick="toggleMenu()">☰</button>
-</div>
+    <a class="hotspot produtos"
+       href="#"
+       aria-label="Produtos"></a>
 
-<a class="whatsapp-number" href="https://wa.me/955873601">
-  🟢 955873601
-</a>
+    <a class="hotspot sobre"
+       href="https://wa.me/244955873601?text=Olá! Gostaria de conhecer a Cultura Afro-Americana."
+       target="_blank"
+       rel="noopener"
+       aria-label="Sobre nós"></a>
 
-</nav>
-</header>
+    <a class="hotspot contacto"
+       href="https://wa.me/244955873601?text=Olá! Gostaria de entrar em contacto."
+       target="_blank"
+       rel="noopener"
+       aria-label="Contacto"></a>
 
-<!-- BANNER PRINCIPAL -->
+    <!-- PESQUISA -->
+    <a class="hotspot pesquisa"
+       href="https://wa.me/244955873601?text=Olá! Quero consultar os produtos disponíveis."
+       target="_blank"
+       rel="noopener"
+       aria-label="Pesquisar produtos"></a>
 
-<section class="hero" id="inicio">
-  <div class="hero-content">
-    <span class="hero-label">ROUPAS & ACESSÓRIOS DE MODA</span>
+    <!-- WHATSAPP SUPERIOR -->
+    <a class="hotspot whatsapp-topo"
+       href="https://wa.me/244955873601?text=Olá! Vim pelo site Cultura Afro-Americana."
+       target="_blank"
+       rel="noopener"
+       aria-label="WhatsApp"></a>
 
-    <h1>
-      CULTURA<br>
-      <span>AFRO-AMERICANA</span>
-    </h1>
+    <!-- COMPRAR AGORA -->
+    <a class="hotspot comprar"
+       href="https://wa.me/244955873601?text=Olá! Quero fazer uma encomenda na Cultura Afro-Americana."
+       target="_blank"
+       rel="noopener"
+       aria-label="Comprar agora"></a>
 
-    <p>
-      Vista o seu estilo com orgulho!
-      Descubra roupas e acessórios que representam
-      personalidade, atitude e elegância.
-    </p>
+    <!-- CATEGORIAS -->
+    <a class="hotspot cat1" href="https://wa.me/244955873601?text=Olá! Quero ver as calças disponíveis." aria-label="Calças"></a>
 
-    <div class="hero-buttons">
-      <a href="#produtos" class="btn btn-red">🛒 COMPRAR AGORA</a>
-      <a href="https://wa.me/955873601" class="btn btn-white">FALAR CONNOSCO</a>
-    </div>
-  </div>
+    <a class="hotspot cat2" href="https://wa.me/244955873601?text=Olá! Quero ver as T-shirts disponíveis." aria-label="T-shirts"></a>
 
-  <div class="hero-decoration">🇺🇸</div>
-</section>
+    <a class="hotspot cat3" href="https://wa.me/244955873601?text=Olá! Quero ver os casacos disponíveis." aria-label="Casacos"></a>
 
-<!-- BENEFÍCIOS -->
+    <a class="hotspot cat4" href="https://wa.me/244955873601?text=Olá! Quero ver os calções disponíveis." aria-label="Calções"></a>
 
-<div class="benefits">
-  <div class="benefit"><b>👍</b>Qualidade Garantida</div>
-  <div class="benefit"><b>🛡️</b>Compra Segura</div>
-  <div class="benefit"><b>🚚</b>Entrega em Luanda</div>
-  <div class="benefit"><b>🎧</b>Atendimento Personalizado</div>
-</div>
+    <a class="hotspot cat5" href="https://wa.me/244955873601?text=Olá! Quero ver as peças de escorno disponíveis." aria-label="Parte Escorno"></a>
 
-<!-- CATEGORIAS -->
+    <a class="hotspot cat6" href="https://wa.me/244955873601?text=Olá! Quero ver os calçados disponíveis." aria-label="Calçados"></a>
 
-<main class="container">
+    <a class="hotspot cat7" href="https://wa.me/244955873601?text=Olá! Quero ver os acessórios disponíveis." aria-label="Acessórios"></a>
 
-<section id="categorias">
-  <div class="section-title">
-    <h2>⭐ Nossas Categorias ⭐</h2>
-  </div>
+    <a class="hotspot cat8" href="https://wa.me/244955873601?text=Olá! Quero ver os chapéus e camisas disponíveis." aria-label="Chapéus e Camisas"></a>
 
-  <div class="categories" id="categoryGrid"></div>
-</section>
+    <!-- PRODUTOS EM DESTAQUE -->
+    <a class="hotspot prod1" href="https://wa.me/244955873601?text=Olá! Quero encomendar a Calça Jeans Premium de 45.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Calça Jeans Premium"></a>
 
-<!-- PRODUTOS -->
+    <a class="hotspot prod2" href="https://wa.me/244955873601?text=Olá! Quero encomendar a T-Shirt Nike de 20.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar T-Shirt Nike"></a>
 
-<section id="produtos" style="margin-top:35px">
+    <a class="hotspot prod3" href="https://wa.me/244955873601?text=Olá! Quero encomendar o Casaco Moderno de 50.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Casaco Moderno"></a>
 
-  <div class="section-title">
-    <h2>⭐ Produtos em Destaque ⭐</h2>
-    <p>Escolha o seu produto e encomende pelo WhatsApp.</p>
-  </div>
+    <a class="hotspot prod4" href="https://wa.me/244955873601?text=Olá! Quero encomendar o Calção Desportivo de 25.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Calção Desportivo"></a>
 
-  <div class="product-tools">
-    <span id="resultCount">Todos os produtos</span>
+    <a class="hotspot prod5" href="https://wa.me/244955873601?text=Olá! Quero encomendar a Parte Escorno de 30.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Parte Escorno"></a>
 
-    <select id="sort" onchange="renderProducts()">
-      <option value="default">Ordenar produtos</option>
-      <option value="low">Menor preço</option>
-      <option value="high">Maior preço</option>
-    </select>
-  </div>
+    <a class="hotspot prod6" href="https://wa.me/244955873601?text=Olá! Quero encomendar o Calçado Desportivo de 60.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Calçado Desportivo"></a>
 
-  <div class="products" id="productGrid"></div>
+    <a class="hotspot prod7" href="https://wa.me/244955873601?text=Olá! Quero encomendar o Boné Estiloso de 18.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Boné Estiloso"></a>
 
-</section>
+    <a class="hotspot prod8" href="https://wa.me/244955873601?text=Olá! Quero encomendar a Camisa Social de 35.000 Kz." target="_blank" rel="noopener" aria-label="Encomendar Camisa Social"></a>
 
-<!-- SOBRE -->
-
-<section class="whatsapp-banner" id="sobre">
-
-  <div class="item">
-    <strong>👍</strong>
-    Qualidade<br>Garantida
-  </div>
-
-  <div class="item">
-    <strong>🛡️</strong>
-    Compra Segura
-  </div>
-
-  <div class="item">
-    <strong>🚚</strong>
-    Entrega<br>em Luanda
-  </div>
-
-  <div class="item">
-    <strong>🎧</strong>
-    Atendimento<br>Personalizado
-  </div>
-
-  <a href="https://wa.me/955873601" class="whatsapp-call">
-    <small>Faça já a sua encomenda pelo WhatsApp</small>
-    <strong>955873601</strong>
-    <small>Rápido • Fácil • Seguro</small>
-  </a>
-
-</section>
+    <!-- WHATSAPP INFERIOR -->
+    <a class="hotspot whatsapp-inferior"
+       href="https://wa.me/244955873601?text=Olá! Quero fazer uma encomenda na Cultura Afro-Americana."
+       target="_blank"
+       rel="noopener"
+       aria-label="Fazer encomenda pelo WhatsApp"></a>
 
 </main>
-
-<!-- RODAPÉ -->
-
-<footer id="contacto">
-
-<div class="footer-content">
-
-  <div class="footer-brand">
-    CULTURA<br>
-    <span>AFRO-AMERICANA</span>
-    <br>
-    <small style="font-size:11px">ROUPAS & ACESSÓRIOS DE MODA</small>
-  </div>
-
-  <div class="footer-slogan">
-    Moda que combina com você!
-  </div>
-
-  <div class="footer-location">
-    📍 Luanda & Luanda
-    <br>
-    <small>Encomendas em todo Angola 🇦🇴</small>
-    <br>
-    WhatsApp: 955873601
-  </div>
-
-</div>
-
-<div class="copyright">
-  © <span id="year"></span> Cultura Afro-Americana.
-  Todos os direitos reservados.
-</div>
-
-</footer>
-
-<a class="floating-whatsapp"
-href="https://wa.me/955873601">
-  ☎ WhatsApp
-</a>
-
-<!-- CARRINHO -->
-
-<div class="cart-panel" id="cartPanel">
-  <div class="cart-box">
-
-    <div class="cart-header">
-      <h2>Meu Carrinho</h2>
-      <button onclick="closeCart()">✕</button>
-    </div>
-
-    <div id="cartItems"></div>
-
-    <div class="cart-total" id="cartTotal">
-      Total: 0 Kz
-    </div>
-
-    <button class="checkout" onclick="checkout()">
-      FINALIZAR PELO WHATSAPP
-    </button>
-
-  </div>
-</div>
-
-<script>
-
-// ==================================
-// CONFIGURAÇÕES DA LOJA
-// ==================================
-
-const WHATSAPP = "955873601";
-
-// ==================================
-// CATEGORIAS
-// ==================================
-
-const categories = [
-  {name:"Calças",icon:"👖"},
-  {name:"T'SHIRT",icon:"👕"},
-  {name:"Casacos",icon:"🧥"},
-  {name:"Calções",icon:"🩳"},
-  {name:"Parte Escorno",icon:"👔"},
-  {name:"Calçados",icon:"👟"},
-  {name:"Acessórios",icon:"⌚"},
-  {name:"Chapéus & Camisas",icon:"🧢"}
-];
-
-// ==================================
-// PRODUTOS
-// ALTERE NOMES E PREÇOS AQUI
-// ==================================
-
-const products = [
-
-{
- id:1,
- name:"Calça Jeans Premium",
- category:"Calças",
- price:45000,
- image:"https://images.unsplash.com/photo-1542272604-787c3835535d?w=600"
-},
-
-{
- id:2,
- name:"T-Shirt Nike",
- category:"T'SHIRT",
- price:20000,
- image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
-},
-
-{
- id:3,
- name:"Casaco Moderno",
- category:"Casacos",
- price:50000,
- image:"https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
-},
-
-{
- id:4,
- name:"Calção Desportivo",
- category:"Calções",
- price:25000,
- image:"https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=600"
-},
-
-{
- id:5,
- name:"Parte Escorno",
- category:"Parte Escorno",
- price:30000,
- image:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600"
-},
-
-{
- id:6,
- name:"Calçado Desportivo",
- category:"Calçados",
- price:60000,
- image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
-},
-
-{
- id:7,
- name:"Boné Estiloso",
- category:"Acessórios",
- price:18000,
- image:"https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600"
-},
-
-{
- id:8,
- name:"Camisa Social",
- category:"Chapéus & Camisas",
- price:35000,
- image:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600"
-}
-
-];
-
-// ==================================
-// VARIÁVEIS
-// ==================================
-
-let activeCategory = "Todas";
-let cart = [];
-
-const formatPrice = value =>
-  new Intl.NumberFormat("pt-AO").format(value)+" Kz";
-
-// ==================================
-// MOSTRAR CATEGORIAS
-// ==================================
-
-function renderCategories() {
-
- const grid = document.getElementById("categoryGrid");
-
- grid.innerHTML = categories.map(cat => `
-   <div class="category"
-        onclick="filterCategory('${cat.name}')">
-
-      <div class="category-image">
-        ${cat.icon}
-      </div>
-
-      <h3>${cat.name}</h3>
-
-      <button>Ver Produtos ➜</button>
-
-   </div>
- `).join("");
-
-}
-
-// ==================================
-// FILTRAR CATEGORIAS
-// ==================================
-
-function filterCategory(category) {
-
- activeCategory = category;
-
- renderProducts();
-
- document.getElementById("produtos")
- .scrollIntoView({behavior:"smooth"});
-
-}
-
-// ==================================
-// MOSTRAR PRODUTOS
-// ==================================
-
-function renderProducts() {
-
- const query = document
- .getElementById("search")
- .value.toLowerCase();
-
- let list = products.filter(product => {
-
-   const categoryMatch =
-     activeCategory === "Todas" ||
-     product.category === activeCategory;
-
-   const searchMatch =
-     product.name.toLowerCase().includes(query) ||
-     product.category.toLowerCase().includes(query);
-
-   return categoryMatch && searchMatch;
-
- });
-
- const sort = document.getElementById("sort").value;
-
- if(sort === "low") {
-   list.sort((a,b)=>a.price-b.price);
- }
-
- if(sort === "high") {
-   list.sort((a,b)=>b.price-a.price);
- }
-
- document.getElementById("resultCount").textContent =
-   list.length+" produto(s) encontrado(s)";
-
- const grid = document.getElementById("productGrid");
-
- if(list.length === 0) {
-   grid.innerHTML = "<p>Nenhum produto encontrado.</p>";
-   return;
- }
-
- grid.innerHTML = list.map(product => `
-
-   <article class="product">
-
-      <img
-        src="${product.image}"
-        alt="${product.name}"
-        loading="lazy"
-        onerror="this.src='https://placehold.co/400x400?text=Produto'"
-      >
-
-      <div class="product-info">
-
-        <h3>${product.name}</h3>
-
-        <div class="product-category">
-          ${product.category}
-        </div>
-
-        <div class="product-price">
-          Preço: <span>${formatPrice(product.price)}</span>
-        </div>
-
-        <button
-          class="order-btn"
-          onclick="orderProduct(${product.id})">
-
-          🟢 Encomendar
-
-        </button>
-
-        <button
-          class="order-btn"
-          style="margin-top:6px;background:#102e79"
-          onclick="addToCart(${product.id})">
-
-          + Adicionar ao carrinho
-
-        </button>
-
-      </div>
-
-   </article>
-
- `).join("");
-
-}
-
-// ==================================
-// ENCOMENDAR PRODUTO PELO WHATSAPP
-// ==================================
-
-function orderProduct(id) {
-
- const product = products.find(p=>p.id===id);
-
- const message =
- `Olá! Quero fazer uma encomenda na CULTURA AFRO-AMERICANA.
-
-Produto: ${product.name}
-
-Categoria: ${product.category}
-
-Preço: ${formatPrice(product.price)}
-
-Gostaria de confirmar a disponibilidade, tamanhos e entrega.`;
-
- window.open(
-   "https://wa.me/"+WHATSAPP+"?text="+
-   encodeURIComponent(message),
-   "_blank"
- );
-
-}
-
-// ==================================
-// CARRINHO
-// ==================================
-
-function addToCart(id) {
-
- const product = products.find(p=>p.id===id);
-
- const existing = cart.find(p=>p.id===id);
-
- if(existing) {
-   existing.quantity++;
- } else {
-   cart.push({...product,quantity:1});
- }
-
- renderCart();
- openCart();
-
-}
-
-function renderCart() {
-
- const count = cart.reduce(
-   (sum,p)=>sum+p.quantity,0
- );
-
- document.getElementById("cartCount").textContent=count;
-
- const box = document.getElementById("cartItems");
-
- if(cart.length===0) {
-
-   box.innerHTML="<p>O carrinho está vazio.</p>";
-
- } else {
-
-   box.innerHTML=cart.map(p=>`
-
-     <div class="cart-item">
-
-       <div>
-         <strong>${p.name}</strong>
-         <br>
-         ${p.quantity} x ${formatPrice(p.price)}
-       </div>
-
-       <div>
-         <strong>${formatPrice(p.price*p.quantity)}</strong>
-         <br>
-         <button onclick="removeCart(${p.id})">
-           Remover
-         </button>
-       </div>
-
-     </div>
-
-   `).join("");
-
- }
-
- const total = cart.reduce(
-   (sum,p)=>sum+p.price*p.quantity,0
- );
-
- document.getElementById("cartTotal").textContent =
-   "Total: "+formatPrice(total);
-
-}
-
-function removeCart(id) {
-
- cart=cart.filter(p=>p.id!==id);
-
- renderCart();
-
-}
-
-function openCart() {
-
- document.getElementById("cartPanel")
- .classList.add("active");
-
-}
-
-function closeCart() {
-
- document.getElementById("cartPanel")
- .classList.remove("active");
-
-}
-
-// ==================================
-// FINALIZAR COMPRA
-// ==================================
-
-function checkout() {
-
- if(cart.length===0) {
-   alert("O carrinho está vazio!");
-   return;
- }
-
- const items=cart.map(p=>
-   `${p.name} - ${p.quantity} unidade(s) - ${formatPrice(p.price*p.quantity)}`
- ).join("\n");
-
- const total=cart.reduce(
-   (sum,p)=>sum+p.price*p.quantity,0
- );
-
- const message=
- `Olá! Quero finalizar a minha encomenda na CULTURA AFRO-AMERICANA.
-
-${items}
-
-TOTAL: ${formatPrice(total)}
-
-Por favor, confirme a disponibilidade e a entrega.`;
-
- window.open(
-   "https://wa.me/"+WHATSAPP+"?text="+
-   encodeURIComponent(message),
-   "_blank"
- );
-
-}
-
-// ==================================
-// MENU MOBILE
-// ==================================
-
-function toggleMenu() {
-
- document.getElementById("menu")
- .classList.toggle("open");
-
-}
-
-// ==================================
-// INICIALIZAÇÃO
-// ==================================
-
-document.getElementById("search")
-.addEventListener("input",renderProducts);
-
-document.getElementById("year").textContent =
-new Date().getFullYear();
-
-renderCategories();
-renderProducts();
-renderCart();
-
-</script>
 
 </body>
 </html>
