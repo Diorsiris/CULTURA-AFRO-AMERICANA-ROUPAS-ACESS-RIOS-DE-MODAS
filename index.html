@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-AO">
 <head>
@@ -216,6 +215,7 @@ button, input {
   height: auto;
   object-fit: contain;
   object-position: center;
+  cursor: zoom-in;
 }
 
 /* =====================================
@@ -300,6 +300,12 @@ button, input {
   height: 100%;
   object-fit: contain;
   object-position: center;
+  cursor: zoom-in;
+  transition: transform .2s;
+}
+
+.imagem-categoria img:hover {
+  transform: scale(1.04);
 }
 
 .cartao-categoria h3 {
@@ -364,6 +370,12 @@ button, input {
   height: 100%;
   object-fit: contain;
   object-position: center;
+  cursor: zoom-in;
+  transition: transform .2s;
+}
+
+.imagem-produto img:hover {
+  transform: scale(1.04);
 }
 
 .cartao-produto h3 {
@@ -635,6 +647,80 @@ button, input {
   font-weight: 700;
   color: #555;
   grid-column: 1 / -1;
+}
+
+/* =====================================
+   MODAL / LIGHTBOX DE IMAGENS
+===================================== */
+
+.modal-imagem {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(7, 18, 56, 0.94);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.modal-imagem.aberto {
+  display: flex;
+}
+
+.modal-imagem-conteudo {
+  position: relative;
+  max-width: 96vw;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-imagem img {
+  max-width: 94vw;
+  max-height: 82vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+}
+
+.modal-legenda {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.modal-fechar {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: var(--vermelho);
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  z-index: 10000;
+}
+
+.modal-fechar:hover {
+  background: #b90010;
 }
 
 /* =====================================
@@ -1019,6 +1105,7 @@ button, input {
     <a href="#produtos" aria-label="Ver produtos">
 
       <img
+        class="foto-ampliavel"
         src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP7O6JpkwF5ZKqgXQ2pkmMfrd0dZzJE6VUZwKy8gPCKcPRalNMEh2n3AYUKk47sKxzd44UEUIIK1O2JtWa0mYRK_wd_jntxwigMIILZf1P9pD4d66o6k4GUovId7MOSkM0mKAacxa3ugM-t5A3hmk2KI2CMdphArF0HzbMfP03ZnhPGuLAFsYKj4M-JWc/s1536/cultura-afro-banner.jpg"
         alt="Cultura Afro-Americana - Vista o seu estilo com orgulho"
       >
@@ -1043,7 +1130,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Calças">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-calcas.jpg" alt="Calças">
+          <img class="foto-ampliavel" src="imagens/categoria-calcas.jpg" alt="Calças">
         </div>
         <h3>Calças</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1051,7 +1138,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="T-Shirt">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-tshirt.jpg" alt="T-Shirt">
+          <img class="foto-ampliavel" src="imagens/categoria-tshirt.jpg" alt="T-Shirt">
         </div>
         <h3>T'SHIRT</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1059,7 +1146,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Casacos">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-casacos.jpg" alt="Casacos">
+          <img class="foto-ampliavel" src="imagens/categoria-casacos.jpg" alt="Casacos">
         </div>
         <h3>Casacos</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1067,7 +1154,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Calções">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-calcoes.jpg" alt="Calções">
+          <img class="foto-ampliavel" src="imagens/categoria-calcoes.jpg" alt="Calções">
         </div>
         <h3>Calções</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1075,7 +1162,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Parte Escorno">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-parte-escorno.jpg" alt="Parte Escorno">
+          <img class="foto-ampliavel" src="imagens/categoria-parte-escorno.jpg" alt="Parte Escorno">
         </div>
         <h3>Parte Escorno</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1083,7 +1170,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Calçados">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-calcados.jpg" alt="Calçados">
+          <img class="foto-ampliavel" src="imagens/categoria-calcados.jpg" alt="Calçados">
         </div>
         <h3>Calçados</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1091,7 +1178,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Acessórios">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-acessorios.jpg" alt="Acessórios">
+          <img class="foto-ampliavel" src="imagens/categoria-acessorios.jpg" alt="Acessórios">
         </div>
         <h3>Acessórios</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1099,7 +1186,7 @@ button, input {
 
       <a href="#produtos" class="cartao-categoria" data-categoria="Chapéus Camisas">
         <div class="imagem-categoria">
-          <img src="imagens/categoria-chapeus.jpg" alt="Chapéus e Camisas">
+          <img class="foto-ampliavel" src="imagens/categoria-chapeus.jpg" alt="Chapéus e Camisas">
         </div>
         <h3>Chapéus & Camisas</h3>
         <span class="botao-ver">Ver Produtos ➜</span>
@@ -1126,7 +1213,7 @@ button, input {
       <article class="cartao-produto" data-nome="Calça Jeans Premium" data-categoria="Calças">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-calca-jeans.jpg" alt="Calça Jeans Premium">
+          <img class="foto-ampliavel" src="imagens/produto-calca-jeans.jpg" alt="Calça Jeans Premium">
         </div>
 
         <h3>Calça Jeans Premium</h3>
@@ -1141,7 +1228,7 @@ button, input {
       <article class="cartao-produto" data-nome="T-Shirt Nike" data-categoria="T-Shirt">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-tshirt.jpg" alt="T-Shirt Nike">
+          <img class="foto-ampliavel" src="imagens/produto-tshirt.jpg" alt="T-Shirt Nike">
         </div>
 
         <h3>T-Shirt Nike</h3>
@@ -1156,7 +1243,7 @@ button, input {
       <article class="cartao-produto" data-nome="Casaco Moderno" data-categoria="Casacos">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-casaco.jpg" alt="Casaco Moderno">
+          <img class="foto-ampliavel" src="imagens/produto-casaco.jpg" alt="Casaco Moderno">
         </div>
 
         <h3>Casaco Moderno</h3>
@@ -1171,7 +1258,7 @@ button, input {
       <article class="cartao-produto" data-nome="Calção Desportivo" data-categoria="Calções">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-calcoes.jpg" alt="Calção Desportivo">
+          <img class="foto-ampliavel" src="imagens/produto-calcoes.jpg" alt="Calção Desportivo">
         </div>
 
         <h3>Calção Desportivo</h3>
@@ -1186,7 +1273,7 @@ button, input {
       <article class="cartao-produto" data-nome="Parte Escorno" data-categoria="Parte Escorno">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-parte-escorno.jpg" alt="Parte Escorno">
+          <img class="foto-ampliavel" src="imagens/produto-parte-escorno.jpg" alt="Parte Escorno">
         </div>
 
         <h3>Parte Escorno</h3>
@@ -1201,7 +1288,7 @@ button, input {
       <article class="cartao-produto" data-nome="Calçado Desportivo" data-categoria="Calçados">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-calcado.jpg" alt="Calçado Desportivo">
+          <img class="foto-ampliavel" src="imagens/produto-calcado.jpg" alt="Calçado Desportivo">
         </div>
 
         <h3>Calçado Desportivo</h3>
@@ -1216,7 +1303,7 @@ button, input {
       <article class="cartao-produto" data-nome="Boné Estiloso" data-categoria="Acessórios">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-bone.jpg" alt="Boné Estiloso">
+          <img class="foto-ampliavel" src="imagens/produto-bone.jpg" alt="Boné Estiloso">
         </div>
 
         <h3>Boné Estiloso</h3>
@@ -1231,7 +1318,7 @@ button, input {
       <article class="cartao-produto" data-nome="Camisa Social" data-categoria="Camisas">
 
         <div class="imagem-produto">
-          <img src="imagens/produto-camisa.jpg" alt="Camisa Social">
+          <img class="foto-ampliavel" src="imagens/produto-camisa.jpg" alt="Camisa Social">
         </div>
 
         <h3>Camisa Social</h3>
@@ -1353,6 +1440,18 @@ button, input {
   aria-label="Falar pelo WhatsApp"
 >☎</a>
 
+<!-- =====================================
+     LIGHTBOX (FOTO EM ECRÃ INTEIRO)
+===================================== -->
+
+<div class="modal-imagem" id="modalImagem" aria-hidden="true">
+  <button class="modal-fechar" id="fecharModal" type="button" aria-label="Fechar foto">✕</button>
+  <div class="modal-imagem-conteudo">
+    <img id="imagemAmpliada" src="" alt="">
+    <p class="modal-legenda" id="legendaImagem"></p>
+  </div>
+</div>
+
 <script>
 
 /* =====================================
@@ -1465,7 +1564,12 @@ campoPesquisa.addEventListener("input", () => {
 
 document.querySelectorAll(".cartao-categoria").forEach(categoria => {
 
-  categoria.addEventListener("click", () => {
+  categoria.addEventListener("click", evento => {
+
+    // Se clicar diretamente na foto, abre a foto em vez de filtrar
+    if (evento.target.classList.contains("foto-ampliavel")) {
+      return;
+    }
 
     const nomeCategoria = categoria.dataset.categoria;
 
@@ -1475,6 +1579,53 @@ document.querySelectorAll(".cartao-categoria").forEach(categoria => {
 
   });
 
+});
+
+/* =====================================
+   ABRIR FOTOS POR COMPLETO (LIGHTBOX)
+===================================== */
+
+const modalImagem = document.getElementById("modalImagem");
+const imagemAmpliada = document.getElementById("imagemAmpliada");
+const legendaImagem = document.getElementById("legendaImagem");
+const fecharModal = document.getElementById("fecharModal");
+
+function abrirFoto(img) {
+  imagemAmpliada.src = img.currentSrc || img.src;
+  imagemAmpliada.alt = img.alt || "Imagem ampliada";
+  legendaImagem.textContent = img.alt || "";
+  modalImagem.classList.add("aberto");
+  modalImagem.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+
+function fecharFoto() {
+  modalImagem.classList.remove("aberto");
+  modalImagem.setAttribute("aria-hidden", "true");
+  imagemAmpliada.src = "";
+  document.body.style.overflow = "";
+}
+
+document.querySelectorAll(".foto-ampliavel").forEach(img => {
+  img.addEventListener("click", evento => {
+    evento.preventDefault();
+    evento.stopPropagation();
+    abrirFoto(img);
+  });
+});
+
+fecharModal.addEventListener("click", fecharFoto);
+
+modalImagem.addEventListener("click", evento => {
+  if (evento.target === modalImagem) {
+    fecharFoto();
+  }
+});
+
+document.addEventListener("keydown", evento => {
+  if (evento.key === "Escape" && modalImagem.classList.contains("aberto")) {
+    fecharFoto();
+  }
 });
 
 /* =====================================
